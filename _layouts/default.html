@@ -13,6 +13,9 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {%- comment -%} 한/영 쌍이 있으면 검색엔진에 서로를 번역본으로 알린다. 한국어판은 /<slug>/, 영문판은 /<slug>/en/ 이다. {%- endcomment -%}
   {%- assign url_parts = page.url | split: "/" -%}
+  {%- comment -%} 대표 이미지는 _data/covers.yml에서 slug(주소의 첫 칸)로 찾는다. 한/영이 같은 이미지를 쓴다. {%- endcomment -%}
+  {%- assign cover = nil -%}
+  {%- if url_parts.size > 1 -%}{%- assign slug = url_parts[1] -%}{%- assign cover = site.data.covers[slug] -%}{%- endif -%}
   {%- assign ko_url = "" -%}
   {%- if page.lang == "en" and url_parts.size == 3 and url_parts[2] == "en" -%}
     {%- assign ko_url = "/" | append: url_parts[1] | append: "/" -%}
@@ -29,7 +32,16 @@
     {%- endif -%}
   {%- endif %}
   {% if page.description %}<meta property="og:description" content="{{ page.description }}">{% endif %}
+  {%- if cover %}
+  {%- assign og_img = cover.images | first %}
+  <meta property="og:image" content="{{ '/assets/covers/' | append: og_img.src | absolute_url }}">
+  <meta property="og:image:width" content="{{ og_img.w }}">
+  <meta property="og:image:height" content="{{ og_img.h }}">
+  <meta property="og:image:alt" content="{% if page.lang == 'ko' %}{{ og_img.alt_ko | escape }}{% else %}{{ og_img.alt_en | escape }}{% endif %}">
+  <meta name="twitter:card" content="summary_large_image">
+  {%- else %}
   <meta name="twitter:card" content="summary">
+  {%- endif %}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -37,7 +49,27 @@
 </head>
 <body>
   <main>
+{%- if cover %}
+{%- comment -%} 본문 파일은 그대로 두고, 제목(h1)과 바이라인(그 뒤 첫 문단) 다음에 그림을 끼운다. {%- endcomment -%}
+{%- capture cover_figure %}
+<figure class="cover{% if cover.images.size > 1 %} cover-pair{% endif %}">
+  <div class="cover-images">
+{%- for im in cover.images %}
+    <img src="{{ '/assets/covers/' | append: im.src | relative_url }}" width="{{ im.w }}" height="{{ im.h }}" style="--ar: {{ im.w | times: 1.0 | divided_by: im.h | round: 4 }}" alt="{% if page.lang == 'ko' %}{{ im.alt_ko | escape }}{% else %}{{ im.alt_en | escape }}{% endif %}" decoding="async">
+{%- endfor %}
+  </div>
+  <figcaption>{% if page.lang == 'ko' %}{{ cover.credit_ko }}{% else %}{{ cover.credit_en }}{% endif %}</figcaption>
+</figure>
+{% endcapture -%}
+{%- assign head = content | split: '</h1>' | first | append: '</h1>' -%}
+{%- assign rest = content | remove_first: head -%}
+{%- assign byline = rest | split: '</p>' | first | append: '</p>' -%}
+{{ head }}{{ byline }}
+{{ cover_figure }}
+{{ rest | remove_first: byline }}
+{%- else %}
 {{ content }}
+{%- endif %}
   </main>
   <footer>
     <a href="{{ '/' | relative_url }}">essays</a> · <a href="https://github.com/nonasking/essays">GitHub</a><br>

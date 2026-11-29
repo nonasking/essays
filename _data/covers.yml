@@ -1,0 +1,174 @@
+# 글마다 하나씩 거는 대표 이미지.
+# 키는 글의 slug(주소의 첫 칸)다. 한국어판과 영문판이 같은 이미지를 쓴다.
+# 본문 파일은 건드리지 않는다. 레이아웃이 제목과 바이라인 바로 아래에 넣고, og:image로도 쓴다.
+# 그래서 이미지를 바꿔도 본문 박제(timestamps/)에는 영향이 없다.
+#
+# images: 파일은 assets/covers/ 아래. w, h는 픽셀 크기(레이아웃 흔들림 방지). 여러 장이면 나란히 놓는다.
+# credit_ko / credit_en: 그림 밑 캡션. HTML 링크를 쓸 수 있다.
+
+server-room:
+  images:
+    - src: server-room.jpg
+      w: 800
+      h: 1200
+      alt_ko: 칠흑 같은 밤하늘 가운데 불빛을 단 작은 비행기 하나
+      alt_en: A lone airplane with its lights on in a pitch-black sky
+  credit_ko: '사진: <a href="https://unsplash.com/photos/YkXdt3429hc">Adam Birkett</a>, Unsplash'
+  credit_en: 'Photo by <a href="https://unsplash.com/photos/YkXdt3429hc">Adam Birkett</a> on Unsplash'
+
+handles:
+  images:
+    - src: handles.jpg
+      w: 1440
+      h: 960
+      alt_ko: 붉은 만년필 펜촉이 반짝이는 면에 닿아 비친 모습
+      alt_en: The red nib of a fountain pen touching a reflective surface
+  credit_ko: '사진: <a href="https://unsplash.com/photos/LxphooAHzvc">Trey Gibson</a>, Unsplash'
+  credit_en: 'Photo by <a href="https://unsplash.com/photos/LxphooAHzvc">Trey Gibson</a> on Unsplash'
+
+counterfire:
+  images:
+    - src: counterfire.jpg
+      w: 1440
+      h: 1085
+      alt_ko: 어둠 속에서 헬멧을 쓴 사람이 불붙은 횃불을 들고 있다
+      alt_en: A helmeted figure holding a burning torch in the dark
+  credit_ko: '사진: <a href="https://www.pexels.com/photo/19535008/">Osman Arabacı</a>, Pexels'
+  credit_en: 'Photo by <a href="https://www.pexels.com/photo/19535008/">Osman Arabacı</a> on Pexels'
+
+heliotropism:
+  images:
+    - src: heliotropism.jpg
+      w: 1440
+      h: 879
+      alt_ko: 키 큰 나무들 사이로 낮은 해가 비쳐 드는 숲
+      alt_en: Low sun shining through a forest of tall trees
+  credit_ko: '사진: <a href="https://unsplash.com/photos/3A-xrkFuIIA">Gerold Hinzen</a>, Unsplash'
+  credit_en: 'Photo by <a href="https://unsplash.com/photos/3A-xrkFuIIA">Gerold Hinzen</a> on Unsplash'
+
+variable-star:
+  images:
+    - src: variable-star.jpg
+      w: 1440
+      h: 960
+      alt_ko: 별이 빽빽한 밤하늘
+      alt_en: A night sky dense with stars
+  credit_ko: '사진: <a href="https://unsplash.com/photos/Q_RBVFFXR_g">Jake Weirick</a>, Unsplash'
+  credit_en: 'Photo by <a href="https://unsplash.com/photos/Q_RBVFFXR_g">Jake Weirick</a> on Unsplash'
+
+interference:
+  images:
+    - src: interference.jpg
+      w: 1440
+      h: 960
+      alt_ko: 잔잔한 물 위에서 두 무리의 동심원 물결이 퍼져 만난다
+      alt_en: Two sets of ripples spreading and meeting on still water
+  credit_ko: '사진: <a href="https://unsplash.com/photos/Q5QspluNZmM">Linus Nylund</a>, Unsplash'
+  credit_en: 'Photo by <a href="https://unsplash.com/photos/Q5QspluNZmM">Linus Nylund</a> on Unsplash'
+
+ignition:
+  images:
+    - src: ignition.jpg
+      w: 800
+      h: 1200
+      alt_ko: 어둠 속 모닥불에서 불티가 위로 솟아오른다
+      alt_en: Sparks rising from a campfire in the dark
+  credit_ko: '사진: <a href="https://unsplash.com/photos/DUXACn8tgp4">Toa Heftiba</a>, Unsplash'
+  credit_en: 'Photo by <a href="https://unsplash.com/photos/DUXACn8tgp4">Toa Heftiba</a> on Unsplash'
+
+statics-and-dynamics:
+  images:
+    - src: statics-and-dynamics-1628.jpg
+      w: 1001
+      h: 1200
+      alt_ko: 렘브란트의 젊은 날 자화상. 헝클어진 머리 아래 눈이 그늘에 잠겨 있다
+      alt_en: Rembrandt's early self-portrait, his eyes in shadow beneath tousled hair
+    - src: statics-and-dynamics-1669.jpg
+      w: 970
+      h: 1200
+      alt_ko: 렘브란트의 예순세 살 자화상. 두 손을 모은 노년의 얼굴
+      alt_en: Rembrandt's self-portrait at sixty-three, an old face above clasped hands
+  credit_ko: '렘브란트, 「자화상」(1628~1629년경), 암스테르담 국립미술관. 「63세의 자화상」(1669), 런던 내셔널 갤러리. 퍼블릭 도메인.'
+  credit_en: 'Rembrandt, <i>Self-Portrait</i> (c. 1628–1629), Rijksmuseum, Amsterdam; <i>Self-Portrait at the Age of 63</i> (1669), National Gallery, London. Public domain.'
+
+ways-of-saying-so:
+  images:
+    - src: ways-of-saying-so.jpg
+      w: 900
+      h: 1200
+      alt_ko: 시골길 가에 선 'THICKLY SETTLED' 도로 표지판
+      alt_en: A 'THICKLY SETTLED' road sign beside a country road
+  credit_ko: '사진: <a href="https://unsplash.com/photos/bMOWcxLVUtg">Cathy Poland</a>, Unsplash'
+  credit_en: 'Photo by <a href="https://unsplash.com/photos/bMOWcxLVUtg">Cathy Poland</a> on Unsplash'
+
+visibility:
+  images:
+    - src: visibility.jpg
+      w: 900
+      h: 1200
+      alt_ko: 흰 벽에 드리운 사람의 그림자와 기둥 그림자
+      alt_en: A person's shadow and the shadow of a pillar cast on a pale wall
+  credit_ko: '사진: <a href="https://www.pexels.com/photo/11728048/">Animesh Srivastava</a>, Pexels'
+  credit_en: 'Photo by <a href="https://www.pexels.com/photo/11728048/">Animesh Srivastava</a> on Pexels'
+
+weight-and-ties:
+  images:
+    - src: weight-and-ties.jpg
+      w: 1440
+      h: 991
+      alt_ko: 계선주 두 개에 굵은 밧줄이 감겨 있다
+      alt_en: Thick rope wound around two mooring bollards
+  credit_ko: '사진: Eric Mclean, Pexels'
+  credit_en: 'Photo by Eric Mclean on Pexels'
+
+server-room-lit:
+  images:
+    - src: server-room-lit.jpg
+      w: 1440
+      h: 810
+      alt_ko: 1873년 지도의 네브래스카 부분. 철길을 따라 측량 격자가 펼쳐져 있다
+      alt_en: Nebraska on an 1873 map, the survey grid spreading along the railroad
+  credit_ko: '미국 연방토지국, 「미국 및 준주 지도」(1873) 부분. 네브래스카를 가로지르는 유니언 퍼시픽 철도와 측량 구획. 미국 의회도서관.'
+  credit_en: 'U.S. General Land Office, <i>Map of the United States and Territories</i> (1873), detail: the Union Pacific across Nebraska and the surveyed grid. Library of Congress.'
+
+tremor:
+  images:
+    - src: tremor.jpg
+      w: 1099
+      h: 1200
+      alt_ko: 다투라의 흰 꽃과 잎, 가시 돋친 열매와 씨앗을 그린 식물 도판
+      alt_en: Botanical plate of datura, with white flowers, leaves, spiny fruit and seeds
+  credit_ko: '발터 오토 뮐러 그림, 『쾰러의 약용 식물』 1권 23번 도판(1887). <a href="https://commons.wikimedia.org/wiki/File:K%C3%B6hler_Datura.jpg">퍼블릭 도메인</a>.'
+  credit_en: 'Walther Otto Müller, <i>Datura stramonium</i>, plate 23 in <i>Köhler''s Medizinal-Pflanzen</i>, vol. 1 (Gera: Franz Eugen Köhler, 1887). Public domain, via <a href="https://commons.wikimedia.org/wiki/File:K%C3%B6hler_Datura.jpg">Wikimedia Commons</a>.'
+
+blurred-words:
+  images:
+    - src: blurred-words.jpg
+      w: 675
+      h: 1200
+      alt_ko: 손이 쇠 주전자를 기울여 흰 주전자에 물을 따른다
+      alt_en: A hand tilting an iron kettle to pour water into a white teapot
+  credit_ko: '사진: 五玄土 ORIENTO, Unsplash'
+  credit_en: 'Photo by 五玄土 ORIENTO on Unsplash'
+
+sensitivity:
+  images:
+    - src: sensitivity.jpg
+      w: 960
+      h: 1200
+      alt_ko: 검은 바탕에서 가는 실 한 가닥에 매달린 애벌레
+      alt_en: A caterpillar hanging from a single thin thread against black
+  credit_ko: '사진: D H J, Pexels'
+  credit_en: 'Photo by D H J on Pexels'
+
+sieve-and-bowl:
+  images:
+    - src: sieve-and-bowl.jpg
+      w: 800
+      h: 1200
+      alt_ko: 사람 눈의 홍채를 가까이 찍은 흑백 사진
+      alt_en: A black-and-white close-up of a human iris
+  credit_ko: '사진: Anastasiya Badun, Unsplash'
+  credit_en: 'Photo by Anastasiya Badun on Unsplash'
+
+# 아직 이미지가 없는 글: being(존재), between(사이), the-way-back(구슬치기)
