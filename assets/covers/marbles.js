@@ -42,7 +42,7 @@
     var first = !this.w;
     this.w = w;
     this.h = h;
-    this.r = Math.max(7, Math.min(w * 0.036, h * 0.08)); // 여섯 개가 상자의 6%쯤을 차지한다
+    this.r = Math.max(7, w / 28);   // 구슬 지름은 상자 폭의 1/14
     this.v0 = w * 0.22;                                  // 속력의 단위(픽셀/초)
     this.k0 = 0.5 * this.balls.length * this.v0 * this.v0; // 평소 운동 에너지(질량 1, 1/2 생략). 구슬 하나의 평소 속력은 0.7 v0쯤
     if (first) return;
@@ -225,9 +225,42 @@
 
   // ---- 그리기
 
-  function draw(ctx, world, colors, aim) {
+  // 바탕 격자: 한 칸이 구슬 하나. "line"은 격자선, "faint"는 그 절반 농도, "dot"은 꼭짓점만.
+  // 색은 --muted에 투명도를 주어, 밝은 화면과 어두운 화면에서 같은 정도로 보이게 한다.
+  var GRID = { line: 0.2, faint: 0.1, dot: 0.45 };
+
+  var GRID_COLS = 12;   // 2:1 상자를 12 x 6칸으로. 한 칸이 구슬 지름(w/14)보다 조금 넉넉하다
+
+  function drawGrid(ctx, world, colors, kind) {
+    if (!GRID[kind]) return;
+    var w = world.w, h = world.h, cell = w / GRID_COLS;
+    var cols = GRID_COLS, rows = Math.max(1, Math.round(h / cell));
+    ctx.globalAlpha = GRID[kind];
+    ctx.strokeStyle = colors.muted;
+    ctx.fillStyle = colors.muted;
+    ctx.lineWidth = 1;
+    if (kind === "dot") {
+      for (var i = 1; i < cols; i++) {
+        for (var j = 1; j < rows; j++) {
+          ctx.beginPath();
+          ctx.arc(i * w / cols, j * h / rows, 1.3, 0, 2 * Math.PI);
+          ctx.fill();
+        }
+      }
+    } else {
+      ctx.beginPath();
+      for (var a = 1; a < cols; a++) { var x = Math.round(a * w / cols) + 0.5; ctx.moveTo(x, 0); ctx.lineTo(x, h); }
+      for (var b = 1; b < rows; b++) { var y = Math.round(b * h / rows) + 0.5; ctx.moveTo(0, y); ctx.lineTo(w, y); }
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function draw(ctx, world, colors, aim, grid) {
     var w = world.w, h = world.h, r = world.r, t = world.time;
     ctx.clearRect(0, 0, w, h);
+
+    drawGrid(ctx, world, colors, grid);
 
     ctx.globalAlpha = 1;
     ctx.lineWidth = 1;
@@ -320,7 +353,8 @@
       paint();
     }
 
-    function paint() { if (world) draw(ctx, world, colors, aim); }
+    // 격자는 그림 틀의 data-grid 값으로 고른다(none, line, faint, dot).
+    function paint() { if (world) draw(ctx, world, colors, aim, fig.getAttribute("data-grid")); }
 
     // 크기는 그림 틀(figure)의 폭에서 정한다. 캔버스 자신의 크기를 재면, 스타일이 늦게 오거나 빠졌을 때
     // 캔버스를 키울수록 다시 재는 크기도 커져서 끝없이 커진다. 그래서 화면상의 크기도 여기서 직접 정해 둔다.
@@ -464,6 +498,34 @@
       });
     }
 
+    // 격자 단추(눈): 격자 없음(none)과 옅은 격자(faint)를 오간다. 처음에는 격자가 없고 눈을 감고 있다.
+    // 누르면 눈을 뜨고 격자가 보인다.
+    var gridBtn = fig.querySelector(".marbles-grid");
+    var SVG = '<svg viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">';
+    var EYE_OPEN = SVG +
+      '<path d="M1.5 8 C3.3 4.6 5.5 3.2 8 3.2 C10.5 3.2 12.7 4.6 14.5 8 C12.7 11.4 10.5 12.8 8 12.8 C5.5 12.8 3.3 11.4 1.5 8 Z"/>' +
+      '<circle cx="8" cy="8" r="2.1"/></svg>';
+    var EYE_SHUT = SVG +   // 감은 눈: 아래로 휜 눈꺼풀 곡선 하나(뜬 눈과 높이를 맞춰 가운데에)
+      '<path d="M1.8 6.6 C4.6 10.2 11.4 10.2 14.2 6.6" stroke-width="1.4"/></svg>';
+    function gridOn() { var g = fig.getAttribute("data-grid"); return !!g && g !== "none"; }
+    function syncGrid() {
+      if (!gridBtn) return;
+      var on = gridOn();
+      var label = on ? (english ? "Hide grid" : "격자 숨기기") : (english ? "Show grid" : "격자 보이기");
+      gridBtn.innerHTML = on ? EYE_OPEN : EYE_SHUT;
+      gridBtn.setAttribute("aria-label", label);
+      gridBtn.title = label;
+    }
+    if (gridBtn) {
+      if (!fig.hasAttribute("data-grid")) fig.setAttribute("data-grid", "none");
+      gridBtn.addEventListener("click", function () {
+        fig.setAttribute("data-grid", gridOn() ? "none" : "faint");
+        syncGrid();
+        paint();
+      });
+      syncGrid();
+    }
+
     readColors();
     size();
     syncToggle();
@@ -490,6 +552,7 @@
       new MutationObserver(readColors).observe(document.documentElement, {
         attributes: true, attributeFilter: ["data-theme", "class", "style"]
       });
+      new MutationObserver(paint).observe(fig, { attributes: true, attributeFilter: ["data-grid"] });
     }
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(paint);
   }
