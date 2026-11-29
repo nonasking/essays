@@ -276,14 +276,12 @@
       ctx.fill();
     }
 
-    // 구슬
+    // 구슬: 속을 칠하지 않는다. 지나온 자취가 원 안 가운데까지 보인다
     ctx.globalAlpha = 1;
     ctx.lineWidth = 1.5;
     world.balls.forEach(function (b) {
       ctx.beginPath();
       ctx.arc(b.x, b.y, r - 0.75, 0, 2 * Math.PI);
-      ctx.fillStyle = colors.paper;
-      ctx.fill();
       ctx.strokeStyle = b.held ? colors.accent : colors.ink;
       ctx.stroke();
     });
