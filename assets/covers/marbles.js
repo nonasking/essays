@@ -353,10 +353,20 @@
       if (running() && !raf) { last = 0; raf = requestAnimationFrame(frame); }
     }
 
+    // 단추는 글자 대신 기호로 보이고, 읽어 주는 이름(aria-label)과 마우스를 올렸을 때의 풀이는 글자로 둔다.
+    // 유니코드 기호(▶, ⏸)는 휴대폰에서 이모지로 바뀌어 그려질 수 있어 SVG로 그린다.
     var english = /^en/i.test(document.documentElement.lang || "");
+    var ICON_PAUSE = '<svg viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true" focusable="false">' +
+      '<rect x="3.5" y="2.5" width="3" height="11" rx="0.5" fill="currentColor"/>' +
+      '<rect x="9.5" y="2.5" width="3" height="11" rx="0.5" fill="currentColor"/></svg>';
+    var ICON_PLAY = '<svg viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true" focusable="false">' +
+      '<path d="M4.5 2.5 L13.5 8 L4.5 13.5 Z" fill="currentColor"/></svg>';
     function syncToggle() {
       if (!toggle) return;
-      toggle.textContent = paused ? (english ? "Play" : "움직이기") : (english ? "Pause" : "멈추기");
+      var label = paused ? (english ? "Play" : "움직이기") : (english ? "Pause" : "멈추기");
+      toggle.innerHTML = paused ? ICON_PLAY : ICON_PAUSE;
+      toggle.setAttribute("aria-label", label);
+      toggle.title = label;
     }
 
     function wake() {

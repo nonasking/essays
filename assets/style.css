@@ -201,18 +201,22 @@ img {
   outline-offset: 3px;
 }
 
+/* 멈춤/재생 단추: 글자 대신 기호. 캡션 글자와 같은 높이, 같은 색 */
 .marbles-toggle {
-  margin-left: 0.25em;
-  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: -0.2em;
+  margin-left: 0.3em;
+  padding: 0.15em;
   border: 0;
+  border-radius: 3px;
   background: none;
   font: inherit;
+  font-size: 1.05em;
+  line-height: 1;
   color: inherit;
   cursor: pointer;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.22em;
-  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
 }
 
 .marbles-toggle:hover {
