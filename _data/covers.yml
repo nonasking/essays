@@ -7,6 +7,8 @@
 # script: 있으면 사진 대신 움직이는 그림(캔버스)을 그 스크립트로 그린다. 이때 images의 첫 장은 og:image와 스크립트가 꺼진 화면에 쓴다.
 #   캡션(credit)은 없어도 된다. 멈춤/재생 단추는 캡션 자리(그림 아래 가운데)에, 격자를 켜고 끄는 눈 단추는 그림 오른쪽 위에 놓인다.
 # credit_ko / credit_en: 그림 밑 캡션. HTML 링크를 쓸 수 있다.
+# name_ko / name_en: 저자가 그림에 붙인 이름(있을 때만). 캡션 첫 줄, 출처 위에 놓인다. 사진 그림에만 쓴다.
+#   작품 제목 부호(〈 〉)는 쓰지 않는다. 사진가가 붙인 제목처럼 보이지 않게, 글이 그 그림을 부르는 말로 둔다.
 
 server-room:
   images:
@@ -170,8 +172,10 @@ sieve-and-bowl:
       h: 2000
       alt_ko: 사람 눈의 홍채를 가까이 찍은 흑백 사진
       alt_en: A black-and-white close-up of a human iris
-  credit_ko: '사진: Anastasiya Badun, Unsplash'
-  credit_en: 'Photo by Anastasiya Badun on Unsplash'
+  name_ko: 호중천(壺中天)
+  name_en: 壺中天, a world inside a jar
+  credit_ko: '사진: Anastasiya Badun, Unsplash (흑백으로 바꿈)'
+  credit_en: 'Photo by Anastasiya Badun on Unsplash (converted to black and white)'
 
 marbles:
   script: marbles.js

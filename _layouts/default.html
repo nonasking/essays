@@ -71,7 +71,7 @@
     <img src="{{ '/assets/covers/' | append: im.src | relative_url }}" width="{{ im.w }}" height="{{ im.h }}" style="--ar: {{ im.w | times: 1.0 | divided_by: im.h | round: 4 }}" alt="{% if page.lang == 'ko' %}{{ im.alt_ko | escape }}{% else %}{{ im.alt_en | escape }}{% endif %}" decoding="async">
 {%- endfor %}
   </div>
-  <figcaption>{% if page.lang == 'ko' %}{{ cover.credit_ko }}{% else %}{{ cover.credit_en }}{% endif %}</figcaption>
+  <figcaption>{% if page.lang == 'ko' %}{% if cover.name_ko %}<span class="cover-name">{{ cover.name_ko }}</span>{% endif %}{{ cover.credit_ko }}{% else %}{% if cover.name_en %}<span class="cover-name">{{ cover.name_en }}</span>{% endif %}{{ cover.credit_en }}{% endif %}</figcaption>
 </figure>
 {%- endif %}
 {% endcapture -%}

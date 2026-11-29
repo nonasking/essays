@@ -185,6 +185,14 @@ img {
   color: inherit;
 }
 
+/* 저자가 그림에 붙인 이름. 출처 위에 한 줄, 출처보다 조금 짙게 */
+.cover-name {
+  display: block;
+  margin-bottom: 0.15rem;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
 /* 움직이는 대표 그림(「구슬치기」). 본문 폭 그대로, 2:1. 구슬 위에서 시작한 손가락만 구슬을 끌고, 나머지는 쪽을 넘긴다 */
 .cover.marbles canvas {
   display: block;
