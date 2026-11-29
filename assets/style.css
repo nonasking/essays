@@ -201,22 +201,27 @@ img {
   outline-offset: 3px;
 }
 
-/* 멈춤/재생 단추: 글자 대신 기호. 캡션 글자와 같은 높이, 같은 색 */
+/* 멈춤/재생 단추: 그림 오른쪽 아래 구석에 얹는다. 평소에는 흐리게, 가리키면 또렷하게 */
+.cover.marbles {
+  position: relative;
+}
+
 .marbles-toggle {
+  position: absolute;
+  right: 0.4rem;
+  bottom: 0.4rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  vertical-align: -0.2em;
-  margin-left: 0.3em;
-  padding: 0.15em;
+  padding: 0.32rem;
   border: 0;
-  border-radius: 3px;
-  background: none;
-  font: inherit;
-  font-size: 1.05em;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--paper) 85%, transparent);
+  font-size: 0.95rem;
   line-height: 1;
-  color: inherit;
+  color: var(--muted);
   cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .marbles-toggle:hover {

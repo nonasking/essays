@@ -5,6 +5,7 @@
 #
 # images: 파일은 assets/covers/ 아래. w, h는 픽셀 크기(레이아웃 흔들림 방지). 여러 장이면 나란히 놓는다.
 # script: 있으면 사진 대신 움직이는 그림(캔버스)을 그 스크립트로 그린다. 이때 images의 첫 장은 og:image와 스크립트가 꺼진 화면에 쓴다.
+#   캡션(credit)은 없어도 된다. 멈춤/재생 단추는 그림 오른쪽 아래 구석에 놓인다.
 # credit_ko / credit_en: 그림 밑 캡션. HTML 링크를 쓸 수 있다.
 
 server-room:
@@ -180,7 +181,5 @@ the-way-back:
       h: 600
       alt_ko: 구슬 여섯 개가 상자 안에서 부딪히며 움직이는 그림. 한 구슬이 멈춰 있던 구슬을 막 쳤다
       alt_en: Six marbles colliding in a box; one has just struck another that was at rest
-  credit_ko: '누르면 구슬이 밀려나고, 구슬을 끌었다 놓으면 그쪽으로 튕긴다.'
-  credit_en: 'Tap to push the marbles; drag a marble and let go to flick it.'
 
 # 아직 이미지가 없는 글: being(존재), between(사이)
