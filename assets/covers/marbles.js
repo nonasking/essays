@@ -315,10 +315,21 @@
 
     function paint() { if (world) draw(ctx, world, colors, aim); }
 
+    // 크기는 그림 틀(figure)의 폭에서 정한다. 캔버스 자신의 크기를 재면, 스타일이 늦게 오거나 빠졌을 때
+    // 캔버스를 키울수록 다시 재는 크기도 커져서 끝없이 커진다. 그래서 화면상의 크기도 여기서 직접 정해 둔다.
+    canvas.style.display = "block";
+    canvas.style.width = "100%";
+    canvas.style.maxWidth = "100%";
+    canvas.style.height = "auto";
+    canvas.style.aspectRatio = "2 / 1";
+    var lastW = 0;
+
     function size() {
-      var cw = canvas.clientWidth, ch = canvas.clientHeight;
-      if (!cw || !ch) return;
-      var dpr = Math.min(window.devicePixelRatio || 1, 3);
+      var cw = Math.floor(fig.clientWidth);
+      if (!cw || cw === lastW) return;
+      lastW = cw;
+      var ch = cw / 2;
+      var dpr = Math.min(window.devicePixelRatio || 1, 3, 4096 / cw);
       canvas.width = Math.round(cw * dpr);
       canvas.height = Math.round(ch * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -357,8 +368,8 @@
     function pos(e) {
       var rc = canvas.getBoundingClientRect();
       return {
-        x: (e.clientX - rc.left) * (canvas.clientWidth / (rc.width || 1)),
-        y: (e.clientY - rc.top) * (canvas.clientHeight / (rc.height || 1))
+        x: (e.clientX - rc.left) * (world.w / (rc.width || 1)),
+        y: (e.clientY - rc.top) * (world.h / (rc.height || 1))
       };
     }
 
@@ -415,8 +426,8 @@
     // 구슬 위에서 시작한 손가락은 쪽을 넘기지 않고 구슬을 끈다. 빈 곳에서는 그대로 넘긴다.
     canvas.addEventListener("touchstart", function (e) {
       if (!world || e.touches.length !== 1) return;
-      var rc = canvas.getBoundingClientRect(), tch = e.touches[0];
-      if (world.ballAt(tch.clientX - rc.left, tch.clientY - rc.top, 1.6)) e.preventDefault();
+      var p = pos(e.touches[0]);
+      if (world.ballAt(p.x, p.y, 1.6)) e.preventDefault();
     }, { passive: false });
 
     canvas.addEventListener("keydown", function (e) {
@@ -440,7 +451,7 @@
     size();
     syncToggle();
 
-    if (window.ResizeObserver) new ResizeObserver(size).observe(canvas);
+    if (window.ResizeObserver) new ResizeObserver(size).observe(fig);
     else window.addEventListener("resize", size);
 
     if (window.IntersectionObserver) {
