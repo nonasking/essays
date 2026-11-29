@@ -173,10 +173,10 @@ sieve-and-bowl:
   credit_ko: '사진: Anastasiya Badun, Unsplash'
   credit_en: 'Photo by Anastasiya Badun on Unsplash'
 
-the-way-back:
+marbles:
   script: marbles.js
   images:
-    - src: the-way-back.png
+    - src: marbles.png
       w: 1200
       h: 600
       alt_ko: 구슬 여섯 개가 상자 안에서 부딪히며 움직이는 그림. 한 구슬이 멈춰 있던 구슬을 막 쳤다

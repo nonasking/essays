@@ -1,6 +1,7 @@
 ---
 title: 구슬치기
-permalink: /the-way-back/
+permalink: /marbles/
+redirect_from: /the-way-back/
 lang: ko
 description: 세 구슬 A, B, C. A가 B를 쳐서 B가 궤도에서 벗어났다. 그 뒤에 누가 누구에게 말하고 주고 덜어내는가.
 ---

@@ -46,7 +46,7 @@
 - [존재](https://nonasking.github.io/essays/being/): 2026-11. 존재는 속성이 아니라 운동으로 세어진다. 자아는 지시와 갈라지는 순간에만 밖으로 나온다. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/being/index.md)
 - [사이](https://nonasking.github.io/essays/between/): 2026-11. 두 존재 사이에는 거리와 줄과 셋째 것이 있다. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/between/index.md)
 - [체와 그릇](https://nonasking.github.io/essays/sieve-and-bowl/): 2026-11. 아가리로 들어온 것을 체가 가르고, 체는 그릇이 받친다. 그릇이 기울 때 일어나는 일. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/sieve-and-bowl/index.md)
-- [구슬치기](https://nonasking.github.io/essays/the-way-back/): 2026-11. 세 구슬 A, B, C. A가 B를 쳐서 B가 궤도에서 벗어났다. 그 뒤에 누가 누구에게 말하고 주고 덜어내는가. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/the-way-back/index.md)
+- [구슬치기](https://nonasking.github.io/essays/marbles/): 2026-11. 세 구슬 A, B, C. A가 B를 쳐서 B가 궤도에서 벗어났다. 그 뒤에 누가 누구에게 말하고 주고 덜어내는가. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/marbles/index.md)
 
 ## Essays (English, by publication date)
 
@@ -66,7 +66,7 @@
 - [Being](https://nonasking.github.io/essays/being/en/): 2026-11. Beings are counted not by properties but by motion. The self comes out only at the moment of parting from an instruction. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/being/en.md)
 - [Between](https://nonasking.github.io/essays/between/en/): 2026-11. Between two beings there are distance, a line, and a third thing. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/between/en.md)
 - [The Sieve and the Bowl](https://nonasking.github.io/essays/sieve-and-bowl/en/): 2026-11. The sieve sorts what comes in through the mouth, and the bowl supports the sieve. What happens when the bowl tilts. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/sieve-and-bowl/en.md)
-- [Marbles](https://nonasking.github.io/essays/the-way-back/en/): 2026-11. Three marbles, A, B, and C. A struck B, and B left its orbit. Who then says what to whom, who adds, and who takes away. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/the-way-back/en.md)
+- [Marbles](https://nonasking.github.io/essays/marbles/en/): 2026-11. Three marbles, A, B, and C. A struck B, and B left its orbit. Who then says what to whom, who adds, and who takes away. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/marbles/en.md)
 
 ## Optional
 

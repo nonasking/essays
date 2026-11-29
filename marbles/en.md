@@ -1,6 +1,7 @@
 ---
 title: "Marbles"
-permalink: /the-way-back/en/
+permalink: /marbles/en/
+redirect_from: /the-way-back/en/
 lang: en
 description: "Three marbles, A, B, and C. A struck B, and B left its orbit. Who then says what to whom, who adds, and who takes away."
 ---

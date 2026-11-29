@@ -10,3 +10,5 @@ defaults:
       layout: default
 plugins:
   - jekyll-sitemap
+  # 옮긴 글의 옛 주소에 새 주소로 넘기는 페이지를 만든다(글의 redirect_from). 예: the-way-back -> marbles
+  - jekyll-redirect-from

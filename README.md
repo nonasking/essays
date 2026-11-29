@@ -4,7 +4,7 @@
 
 Personal essays, published via GitHub Pages: https://nonasking.github.io/essays/
 
-- **Marbles** [Korean](https://nonasking.github.io/essays/the-way-back/) / [English](https://nonasking.github.io/essays/the-way-back/en/)
+- **Marbles** [Korean](https://nonasking.github.io/essays/marbles/) / [English](https://nonasking.github.io/essays/marbles/en/)
 - **The Sieve and the Bowl** [Korean](https://nonasking.github.io/essays/sieve-and-bowl/) / [English](https://nonasking.github.io/essays/sieve-and-bowl/en/)
 - **Between** [Korean](https://nonasking.github.io/essays/between/) / [English](https://nonasking.github.io/essays/between/en/)
 - **Being** [Korean](https://nonasking.github.io/essays/being/) / [English](https://nonasking.github.io/essays/being/en/)
