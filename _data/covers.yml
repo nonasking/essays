@@ -174,8 +174,8 @@ sieve-and-bowl:
       alt_en: A black-and-white close-up of a human iris
   name_ko: 호중천(壺中天)
   name_en: 壺中天, a world inside a jar
-  credit_ko: '사진: Anastasiya Badun, Unsplash (흑백으로 바꿈)'
-  credit_en: 'Photo by Anastasiya Badun on Unsplash (converted to black and white)'
+  credit_ko: '사진: Anastasiya Badun, Unsplash'
+  credit_en: 'Photo by Anastasiya Badun on Unsplash'
 
 marbles:
   script: marbles.js
