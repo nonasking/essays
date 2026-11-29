@@ -7,7 +7,7 @@ description: 세 구슬 A, B, C. A가 B를 쳐서 B가 궤도에서 벗어났다
 
 # 구슬치기
 
-<small>[nonasking](https://github.com/nonasking) · 2026-11</small>
+<small>[nonasking](https://github.com/nonasking) · 2026-11 · [English version](./en/)</small>
 
 <small>*작성 과정에 AI를 깊이 활용한 글입니다. 정확히 어떻게였는지는 글 끝에 밝혀 두었습니다.*</small>
 
