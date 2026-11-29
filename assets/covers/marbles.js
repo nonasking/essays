@@ -311,21 +311,19 @@
 
     // 구슬: 속은 비운다(ㅇ). 원 안에 들어온 자취와 고리는 지워서 바탕이 그대로 비친다.
     // 종이색으로 칠하지 않고 지우는 것이라, 바탕색을 잘못 읽어도 속이 칠해져 보이지 않는다.
-    // 테두리는 2px. 선의 바깥 가장자리가 구슬의 반지름에 오도록 선 두께의 절반만큼 안쪽에 긋는다.
-    var LINE = 2;
     ctx.globalAlpha = 1;
     ctx.save();
     ctx.globalCompositeOperation = "destination-out";
     world.balls.forEach(function (b) {
       ctx.beginPath();
-      ctx.arc(b.x, b.y, r - LINE / 2, 0, 2 * Math.PI);
+      ctx.arc(b.x, b.y, r - 0.75, 0, 2 * Math.PI);
       ctx.fill();
     });
     ctx.restore();
-    ctx.lineWidth = LINE;
+    ctx.lineWidth = 1.5;
     world.balls.forEach(function (b) {
       ctx.beginPath();
-      ctx.arc(b.x, b.y, r - LINE / 2, 0, 2 * Math.PI);
+      ctx.arc(b.x, b.y, r - 0.75, 0, 2 * Math.PI);
       ctx.strokeStyle = b.held ? colors.accent : colors.ink;
       ctx.stroke();
     });
