@@ -56,14 +56,11 @@
 {%- capture cover_figure %}
 {%- if cover.script %}
 {%- assign im = cover.images | first %}
-{%- comment -%} 움직이는 그림: 사진과 같은 자리. 멈춤/재생 단추는 그림 오른쪽 아래 구석에 얹는다. 캡션은 credit이 있을 때만. 스크립트가 꺼져 있으면 정지 그림을 보인다. {%- endcomment %}
+{%- comment -%} 움직이는 그림: 사진과 같은 자리. 멈춤/재생 단추는 다른 글의 그림 출처 자리(그림 아래 가운데)에 둔다. credit이 있으면 그 뒤에 붙는다. 스크립트가 꺼져 있으면 정지 그림을 보인다. {%- endcomment %}
 <figure class="cover marbles">
   <canvas tabindex="0" width="{{ im.w }}" height="{{ im.h }}" aria-label="{% if page.lang == 'ko' %}{{ im.alt_ko | escape }}{% else %}{{ im.alt_en | escape }}{% endif %}"></canvas>
   <noscript><style>.marbles canvas, .marbles-toggle { display: none; }</style><img src="{{ '/assets/covers/' | append: im.src | relative_url }}" width="{{ im.w }}" height="{{ im.h }}" alt="{% if page.lang == 'ko' %}{{ im.alt_ko | escape }}{% else %}{{ im.alt_en | escape }}{% endif %}"></noscript>
-  <button type="button" class="marbles-toggle" aria-label="{% if page.lang == 'ko' %}멈추기{% else %}Pause{% endif %}" title="{% if page.lang == 'ko' %}멈추기{% else %}Pause{% endif %}"><svg viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true" focusable="false"><rect x="3.5" y="2.5" width="3" height="11" rx="0.5" fill="currentColor"/><rect x="9.5" y="2.5" width="3" height="11" rx="0.5" fill="currentColor"/></svg></button>
-{%- if cover.credit_ko %}
-  <figcaption>{% if page.lang == 'ko' %}{{ cover.credit_ko }}{% else %}{{ cover.credit_en }}{% endif %}</figcaption>
-{%- endif %}
+  <figcaption>{% if cover.credit_ko %}{% if page.lang == 'ko' %}{{ cover.credit_ko }}{% else %}{{ cover.credit_en }}{% endif %} {% endif %}<button type="button" class="marbles-toggle" aria-label="{% if page.lang == 'ko' %}멈추기{% else %}Pause{% endif %}" title="{% if page.lang == 'ko' %}멈추기{% else %}Pause{% endif %}"><svg viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true" focusable="false"><rect x="3.5" y="2.5" width="3" height="11" rx="0.5" fill="currentColor"/><rect x="9.5" y="2.5" width="3" height="11" rx="0.5" fill="currentColor"/></svg></button></figcaption>
 </figure>
 <script src="{{ '/assets/covers/' | append: cover.script | relative_url }}?v={{ build }}" defer></script>
 {%- else %}
