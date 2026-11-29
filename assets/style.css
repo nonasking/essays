@@ -100,8 +100,8 @@ li {
   margin: 0.45em 0;
 }
 
-/* 참고 문헌 — 마지막 h2 이후의 목록은 한 급 낮춰 조용하게 */
-h2:last-of-type {
+/* 참고 문헌 — 마지막 h2 이후의 목록은 한 급 낮춰 조용하게. 뒤에 목록이 없는 마지막 h2(본문의 마지막 절)는 그대로 둔다 */
+h2:last-of-type:has(~ ul) {
   border-top: 1px solid var(--rule);
   padding-top: 2.2rem;
   font-size: 1.05rem;
@@ -183,6 +183,45 @@ img {
 
 .cover figcaption a {
   color: inherit;
+}
+
+/* 움직이는 대표 그림(「구슬치기」). 본문 폭 그대로, 2:1. 구슬 위에서 시작한 손가락만 구슬을 끌고, 나머지는 쪽을 넘긴다 */
+.cover.marbles canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  touch-action: pan-y;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cover.marbles canvas:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.marbles-toggle {
+  margin-left: 0.25em;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+}
+
+.marbles-toggle:hover {
+  color: var(--ink);
+}
+
+.marbles-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 ::selection {
