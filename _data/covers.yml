@@ -10,8 +10,8 @@
 server-room:
   images:
     - src: server-room.jpg
-      w: 800
-      h: 1200
+      w: 1333
+      h: 2000
       alt_ko: 칠흑 같은 밤하늘 가운데 불빛을 단 작은 비행기 하나
       alt_en: A lone airplane with its lights on in a pitch-black sky
   credit_ko: '사진: <a href="https://unsplash.com/photos/YkXdt3429hc">Adam Birkett</a>, Unsplash'
@@ -70,8 +70,8 @@ interference:
 ignition:
   images:
     - src: ignition.jpg
-      w: 800
-      h: 1200
+      w: 1333
+      h: 2000
       alt_ko: 어둠 속 모닥불에서 불티가 위로 솟아오른다
       alt_en: Sparks rising from a campfire in the dark
   credit_ko: '사진: <a href="https://unsplash.com/photos/DUXACn8tgp4">Toa Heftiba</a>, Unsplash'
@@ -95,8 +95,8 @@ statics-and-dynamics:
 ways-of-saying-so:
   images:
     - src: ways-of-saying-so.jpg
-      w: 900
-      h: 1200
+      w: 1350
+      h: 1800
       alt_ko: 시골길 가에 선 'THICKLY SETTLED' 도로 표지판
       alt_en: A 'THICKLY SETTLED' road sign beside a country road
   credit_ko: '사진: <a href="https://unsplash.com/photos/bMOWcxLVUtg">Cathy Poland</a>, Unsplash'
@@ -105,8 +105,8 @@ ways-of-saying-so:
 visibility:
   images:
     - src: visibility.jpg
-      w: 900
-      h: 1200
+      w: 1350
+      h: 1800
       alt_ko: 흰 벽에 드리운 사람의 그림자와 기둥 그림자
       alt_en: A person's shadow and the shadow of a pillar cast on a pale wall
   credit_ko: '사진: <a href="https://www.pexels.com/photo/11728048/">Animesh Srivastava</a>, Pexels'
@@ -135,8 +135,8 @@ server-room-lit:
 tremor:
   images:
     - src: tremor.jpg
-      w: 1099
-      h: 1200
+      w: 1280
+      h: 1397
       alt_ko: 다투라의 흰 꽃과 잎, 가시 돋친 열매와 씨앗을 그린 식물 도판
       alt_en: Botanical plate of datura, with white flowers, leaves, spiny fruit and seeds
   credit_ko: '발터 오토 뮐러 그림, 『쾰러의 약용 식물』 1권 23번 도판(1887). <a href="https://commons.wikimedia.org/wiki/File:K%C3%B6hler_Datura.jpg">퍼블릭 도메인</a>.'
@@ -145,8 +145,8 @@ tremor:
 blurred-words:
   images:
     - src: blurred-words.jpg
-      w: 675
-      h: 1200
+      w: 1125
+      h: 2000
       alt_ko: 손이 쇠 주전자를 기울여 흰 주전자에 물을 따른다
       alt_en: A hand tilting an iron kettle to pour water into a white teapot
   credit_ko: '사진: 五玄土 ORIENTO, Unsplash'
@@ -155,8 +155,8 @@ blurred-words:
 sensitivity:
   images:
     - src: sensitivity.jpg
-      w: 960
-      h: 1200
+      w: 1440
+      h: 1800
       alt_ko: 검은 바탕에서 가는 실 한 가닥에 매달린 애벌레
       alt_en: A caterpillar hanging from a single thin thread against black
   credit_ko: '사진: D H J, Pexels'
@@ -165,8 +165,8 @@ sensitivity:
 sieve-and-bowl:
   images:
     - src: sieve-and-bowl.jpg
-      w: 800
-      h: 1200
+      w: 1333
+      h: 2000
       alt_ko: 사람 눈의 홍채를 가까이 찍은 흑백 사진
       alt_en: A black-and-white close-up of a human iris
   credit_ko: '사진: Anastasiya Badun, Unsplash'

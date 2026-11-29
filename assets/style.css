@@ -145,7 +145,8 @@ img {
   max-width: 100%;
 }
 
-/* 대표 이미지. 원본 비율 그대로, 세로 사진은 높이만 제한해 가운데 세운다 */
+/* 대표 이미지. 원본 비율 그대로. 가로 사진은 본문 폭을, 세로 사진은 화면 높이를 채운다.
+   폭 = min(본문 폭, 화면 높이 × 가로세로비). 세로가 길면 화면 높이가, 가로가 길면 본문 폭이 먼저 닿는다 */
 .cover {
   margin: 2.2rem 0 2.4rem;
 }
@@ -153,10 +154,10 @@ img {
 .cover img {
   display: block;
   margin: 0 auto;
-  width: auto;
+  width: min(100%, calc(100vh * var(--ar, 10)));
+  width: min(100%, calc(100svh * var(--ar, 10)));
   height: auto;
   max-width: 100%;
-  max-height: 30rem;
 }
 
 /* 두 장을 나란히: 가로세로비(--ar)만큼 폭을 나눠 높이를 맞춘다 */
@@ -170,7 +171,6 @@ img {
   flex: var(--ar) 1 0%;
   min-width: 0;
   width: 100%;
-  max-height: none;
 }
 
 .cover figcaption {
