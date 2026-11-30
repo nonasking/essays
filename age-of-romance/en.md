@@ -9,7 +9,7 @@ description: "Why the questions of childhood go quiet, and an age in which they 
 
 <small>[nonasking](https://github.com/nonasking) · 2026-11 · [한국어판](../)</small>
 
-<small>*This essay was written with the use of AI. Exactly how is disclosed at the end.*</small>
+<small>*This essay was written with heavy use of AI. Exactly how is disclosed at the end.*</small>
 
 It is the age of romance.
 

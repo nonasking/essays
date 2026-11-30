@@ -6,8 +6,8 @@
 - 필자: nonasking (https://github.com/nonasking)
 - 이용 안내: 발췌와 링크는 환영합니다. 전문 전재는 사전 허가가 필요합니다.
 - Terms: Excerpts and links are welcome; full republication requires permission.
-- AI 활용 고지: 모든 글은 작성 과정에 AI를 활용했고, 글마다 끝에 그 방식을 밝혀 두었다. 대부분은 "AI와 대화한 기록들을 재료로, 나와 AI가 변증법적으로 교전해서, AI의 손을 빌려서 타이핑했다." 「그러하다의 갈래들」은 "내가 물은 것을 AI가 찾아 적고 함께 다듬어 만들었다." 「낭만의 시대」는 "내 말을 재료로 AI와 함께 다듬어 만들었다."
-- AI disclosure: Every essay was written with the use of AI, and each one states how at its end. Most say: written out of the records of conversations with an AI, through dialectical engagement between the author and the machine, typed with the AI's borrowed hands. The Age of Romance was made from the author's words, refined together with an AI.
+- AI 활용 고지: 모든 글은 작성 과정에 AI를 깊이 활용했고, 글마다 끝에 그 방식을 밝혀 두었다. 대부분은 "AI와 대화한 기록들을 재료로, 나와 AI가 변증법적으로 교전해서, AI의 손을 빌려서 타이핑했다." 「그러하다의 갈래들」은 "내가 물은 것을 AI가 찾아 적고 함께 다듬어 만들었다." 「낭만의 시대」는 "내 말을 재료로 AI와 함께 다듬어 만들었다."
+- AI disclosure: Every essay was written with heavy use of AI, and each one states how at its end. Most say: written out of the records of conversations with an AI, through dialectical engagement between the author and the machine, typed with the AI's borrowed hands. The Age of Romance was made from the author's words, refined together with an AI.
 - 원문과 번역: 한국어가 원문이고 영어판은 번역이다. 둘이 다르면 한국어판을 따른다.
 - Originals and translations: Korean is the original; the English versions are translations. Where they differ, the Korean prevails.
 - 인용: 글 제목, nonasking, 글의 주소를 적어 주십시오. 전재 문의는 https://github.com/nonasking/essays/issues 로 받습니다.

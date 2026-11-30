@@ -9,7 +9,7 @@ description: 어릴 때의 물음이 조용해지는 까닭과, 다시 물을 �
 
 <small>[nonasking](https://github.com/nonasking) · 2026-11 · [English version](./en/)</small>
 
-<small>*작성 과정에 AI를 활용한 글입니다. 정확히 어떻게였는지는 글 끝에 밝혀 두었습니다.*</small>
+<small>*작성 과정에 AI를 깊이 활용한 글입니다. 정확히 어떻게였는지는 글 끝에 밝혀 두었습니다.*</small>
 
 낭만의 시대입니다.
 
