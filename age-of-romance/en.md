@@ -43,4 +43,4 @@ When it doesn't know, it goes through the world's literature and the internet an
 
 Now, truly, it is the age of romance, in which you can be a child again.
 
-<small>*This essay was made from my own words, refined together with an AI.*</small>
+<small>*This essay was made from my words, refined together with an AI.*</small>
