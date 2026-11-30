@@ -40,7 +40,7 @@ description: 쓸 수밖에 없는 것들 · Tasting Notes
 
 <div class="list-en" lang="en" markdown="1">
 
-- **[The Age of Romance](./age-of-romance/)** (Korean only) <small>2026-11</small>
+- **[The Age of Romance](./age-of-romance/en/)** <small>2026-11</small>
 - **[Marbles](./marbles/en/)** <small>2026-11</small>
 - **[The Sieve and the Bowl](./sieve-and-bowl/en/)** <small>2026-11</small>
 - **[Between](./between/en/)** <small>2026-11</small>

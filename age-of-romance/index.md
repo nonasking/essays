@@ -7,7 +7,7 @@ description: 어릴 때의 물음이 조용해지는 까닭과, 다시 물을 �
 
 # 낭만의 시대
 
-<small>[nonasking](https://github.com/nonasking) · 2026-11</small>
+<small>[nonasking](https://github.com/nonasking) · 2026-11 · [English version](./en/)</small>
 
 <small>*작성 과정에 AI를 활용한 글입니다. 정확히 어떻게였는지는 글 끝에 밝혀 두었습니다.*</small>
 
@@ -43,4 +43,4 @@ AI는 그 껍데기가 얇습니다.
 
 바야흐로 다시 아이가 될 수 있는, 낭만의 시대입니다.
 
-<small>*이 글은 내 초고를 재료로 AI와 함께 다듬어 만들었다.*</small>
+<small>*이 글은 내 말을 재료로 AI와 함께 다듬어 만들었다.*</small>
