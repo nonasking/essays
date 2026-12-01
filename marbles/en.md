@@ -170,7 +170,7 @@ A value is set on the sentence and taken from A.
 A value is set on the sentence and taken from B.
 
 ## Displacement
-Word, reward, and penalty move what they touch.
+A reckoning moves only the marble it strikes.
 
 Displaced motion screens which marble it was that left its orbit.
 
