@@ -72,7 +72,7 @@ A value is set on the sentence and taken from C.
 | | B | A | C |
 | --- | --- | --- | --- |
 | Word | Facing | Naming | Appeal |
-| Reward | Self-consolation | Remission | Vicarious atonement |
+| Reward | Self-consolation | Remission | Merit transfer |
 | Penalty | Self-torment | Revenge | Lashing out |
 
 ### Facing
@@ -98,7 +98,7 @@ A value is set on the sentence and added to B.
 
 A value is set on the sentence and added to A.
 
-### Vicarious atonement
+### Merit transfer
 "A struck B, and B left its orbit."
 
 A value is set on the sentence and added to C.
