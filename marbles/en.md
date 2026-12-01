@@ -20,9 +20,9 @@ A strikes B. B leaves its orbit.
 
 | | A | B | C |
 | --- | --- | --- | --- |
-| Word | Facing | Apology | Confession |
-| Reward | Self-pardon | Repayment | Almsgiving |
-| Penalty | Self-reproach | Counterattack | Blame-shifting |
+| = | Facing | Apology | Confession |
+| + | Self-pardon | Repayment | Almsgiving |
+| − | Self-reproach | Counterattack | Blame-shifting |
 
 ### Facing
 "A struck B, and B left its orbit." A says this to A.
@@ -71,9 +71,9 @@ A value is set on the sentence and taken from C.
 
 | | B | A | C |
 | --- | --- | --- | --- |
-| Word | Facing | Naming | Appeal |
-| Reward | Self-consolation | Remission | Merit transfer |
-| Penalty | Self-torment | Revenge | Lashing out |
+| = | Facing | Naming | Appeal |
+| + | Self-consolation | Remission | Merit transfer |
+| − | Self-torment | Revenge | Lashing out |
 
 ### Facing
 "A struck B, and B left its orbit." B says this to B.
@@ -122,9 +122,9 @@ A value is set on the sentence and taken from C.
 
 | | C | A | B |
 | --- | --- | --- | --- |
-| Word | Facing | Naming | Acknowledgment |
-| Reward | Benefit | Taking sides | Comfort |
-| Penalty | Shame | Shunning | Devaluation |
+| = | Facing | Naming | Acknowledgment |
+| + | Benefit | Taking sides | Comfort |
+| − | Shame | Shunning | Devaluation |
 
 ### Facing
 "A struck B, and B left its orbit." C says this to C.
