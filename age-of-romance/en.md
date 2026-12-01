@@ -15,9 +15,9 @@ It is the age of romance.
 
 When you were small, did you ever ask someone more grown than you, "What's this?" or "Why?"
 
-Some of them answer, some can't, and some aren't there. To quench the thirst, you have to split a coconut shell and get the water out from inside.
+Some of them answer, some can't, and some aren't there.
 
-The older you get, the thicker the shell. Someone's ego, cultural capital, tuition, and so on.
+To quench the thirst, you have to split a coconut shell and get the water out from inside. The older you get, the thicker the shell. Someone's ego, cultural capital, tuition, and so on.
 
 The questions of childhood do not go quiet because they were all answered and settled.
 
