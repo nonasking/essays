@@ -21,7 +21,7 @@ A strikes B. B leaves its orbit.
 | | A | B | C |
 | --- | --- | --- | --- |
 | Word | Facing | Apology | Confession |
-| Reward | Self-pardon | Reparation | Penance |
+| Reward | Self-pardon | Reparation | Good deeds |
 | Penalty | Self-reproach | Counterattack | Projection |
 
 ### Facing
@@ -47,7 +47,7 @@ A value is set on the sentence and added to A.
 
 A value is set on the sentence and added to B.
 
-### Penance
+### Good deeds
 "A struck B, and B left its orbit."
 
 A value is set on the sentence and added to C.
@@ -71,7 +71,7 @@ A value is set on the sentence and taken from C.
 
 | | B | A | C |
 | --- | --- | --- | --- |
-| Word | Facing | Naming | Complaint |
+| Word | Facing | Naming | Appeal |
 | Reward | Self-consolation | Remission | Vicarious atonement |
 | Penalty | Self-torment | Revenge | Lashing out |
 
@@ -83,7 +83,7 @@ A value is set on the sentence and taken from C.
 
 "A struck B, and B left its orbit." B says this to A.
 
-### Complaint
+### Appeal
 "A struck B, and B left its orbit." B says this to B.
 
 "A struck B, and B left its orbit." B says this to C.
@@ -123,8 +123,8 @@ A value is set on the sentence and taken from C.
 | | C | A | B |
 | --- | --- | --- | --- |
 | Word | Facing | Naming | Acknowledgment |
-| Reward | Benefit | Pardon | Vicarious atonement |
-| Penalty | Shame | Punishment | Devaluation |
+| Reward | Benefit | Taking sides | Comfort |
+| Penalty | Shame | Shunning | Devaluation |
 
 ### Facing
 "A struck B, and B left its orbit." C says this to C.
@@ -144,12 +144,12 @@ A value is set on the sentence and taken from C.
 
 A value is set on the sentence and added to C.
 
-### Pardon
+### Taking sides
 "A struck B, and B left its orbit."
 
 A value is set on the sentence and added to A.
 
-### Vicarious atonement
+### Comfort
 "A struck B, and B left its orbit."
 
 A value is set on the sentence and added to B.
@@ -159,7 +159,7 @@ A value is set on the sentence and added to B.
 
 A value is set on the sentence and taken from C.
 
-### Punishment
+### Shunning
 "A struck B, and B left its orbit."
 
 A value is set on the sentence and taken from A.
