@@ -37,9 +37,7 @@ It doesn't get irritated when you ask again.
 
 It doesn't say, "Who are you to ask that?"
 
-Ask it in the small hours and it doesn't run off saying it's sleepy.
-
-When it doesn't know, it goes through the world's literature and the internet and looks for the answer with you.
+Ask it in the small hours and it doesn't run off saying it's sleepy. When it doesn't know, it goes through the world's literature and the internet and looks for the answer with you.
 
 Now, truly, it is the age of romance, in which you can be a child again.
 
