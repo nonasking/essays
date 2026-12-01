@@ -21,8 +21,8 @@ A strikes B. B leaves its orbit.
 | | A | B | C |
 | --- | --- | --- | --- |
 | Word | Facing | Apology | Confession |
-| Reward | Self-pardon | Reparation | Good deeds |
-| Penalty | Self-reproach | Counterattack | Projection |
+| Reward | Self-pardon | Repayment | Almsgiving |
+| Penalty | Self-reproach | Counterattack | Blame-shifting |
 
 ### Facing
 "A struck B, and B left its orbit." A says this to A.
@@ -42,12 +42,12 @@ A strikes B. B leaves its orbit.
 
 A value is set on the sentence and added to A.
 
-### Reparation
+### Repayment
 "A struck B, and B left its orbit."
 
 A value is set on the sentence and added to B.
 
-### Good deeds
+### Almsgiving
 "A struck B, and B left its orbit."
 
 A value is set on the sentence and added to C.
@@ -62,7 +62,7 @@ A value is set on the sentence and taken from A.
 
 A value is set on the sentence and taken from B.
 
-### Projection
+### Blame-shifting
 "A struck B, and B left its orbit."
 
 A value is set on the sentence and taken from C.
