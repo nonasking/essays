@@ -26,7 +26,7 @@ Research on requests uses the same frame. On a scale of directness it places thr
 
 This essay also divides in two. Explicit and implicit are the scale. Silence, face and body, symbolic action, generalized remarks, and implicating remarks are the means.
 
-The scale has four parts. There is precedent. One analysis holds that a message is made of four elements, "I am saying this to you in this situation" (Haley 1959). Later work defined a blurred message as one that obscures at least one of the four, and scored messages along these four as dimensions (Bavelas, Black, Bryson & Mullett 1986). Of this essay's four, the proposition and the addressee come from there; the receipt and the demand for a response are this essay's own.
+The scale has four parts. There is precedent. One analysis holds that a message can be broken down into four elements: "(1) I (2) am saying something (3) to you (4) in this situation" (Haley 1959). Later work defined a blurred message as one that obscures at least one of the four, and scored messages along these four as dimensions (Bavelas, Black, Bryson & Mullett 1986). Of this essay's four, the proposition and the addressee come from there; the receipt and the demand for a response are this essay's own.
 
 - Proposition: is the content to be conveyed written on the surface?
 - Addressee: is it shown on the surface who is being addressed?
