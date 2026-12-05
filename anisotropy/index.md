@@ -7,7 +7,7 @@ description: 문장의 글자는 같아도 어디를 향했는지와 어디까�
 
 # LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 이방성(異方性)
 
-<small>[nonasking](https://github.com/nonasking) · 2026-12</small>
+<small>[nonasking](https://github.com/nonasking) · 2026-12 · [English version](./en/)</small>
 
 <small>*작성 과정에 AI를 깊이 활용한 글입니다. 정확히 어떻게였는지는 글 끝에 밝혀 두었습니다.*</small>
 

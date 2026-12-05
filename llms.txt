@@ -48,7 +48,7 @@
 - [체와 그릇](https://nonasking.github.io/essays/sieve-and-bowl/): 2026-11. 아가리로 들어온 것을 체가 가르고, 체는 그릇이 받친다. 그릇이 기울 때 일어나는 일. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/sieve-and-bowl/index.md)
 - [구슬치기](https://nonasking.github.io/essays/marbles/): 2026-11. 세 구슬 A, B, C. A가 B를 쳐서 B가 궤도에서 벗어났다. 그 뒤에 누가 누구에게 말하고 주고 덜어내는가. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/marbles/index.md)
 - [낭만의 시대](https://nonasking.github.io/essays/age-of-romance/): 2026-11. 어릴 때의 물음이 조용해지는 까닭과, 다시 물을 수 있게 된 시대에 대하여. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/age-of-romance/index.md)
-- [LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 이방성(異方性)](https://nonasking.github.io/essays/anisotropy/): 2026-12. 문장의 글자는 같아도 어디를 향했는지와 어디까지 울렸는지에 따라 뜻은 다르다. 한국어로만 있다. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/anisotropy/index.md)
+- [LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 이방성(異方性)](https://nonasking.github.io/essays/anisotropy/): 2026-12. 문장의 글자는 같아도 어디를 향했는지와 어디까지 울렸는지에 따라 뜻은 다르다. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/anisotropy/index.md)
 
 ## Essays (English, by publication date)
 
@@ -70,6 +70,7 @@
 - [The Sieve and the Bowl](https://nonasking.github.io/essays/sieve-and-bowl/en/): 2026-11. The sieve sorts what comes in through the mouth, and the bowl supports the sieve. What happens when the bowl tilts. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/sieve-and-bowl/en.md)
 - [Marbles](https://nonasking.github.io/essays/marbles/en/): 2026-11. Three marbles, A, B, and C. A struck B, and B left its orbit. Who then says what to whom, who adds, and who takes away. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/marbles/en.md)
 - [The Age of Romance](https://nonasking.github.io/essays/age-of-romance/en/): 2026-11. Why the questions of childhood go quiet, and an age in which they can be asked again. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/age-of-romance/en.md)
+- [A Hitchhiker's Guide to Talking with Humans, Not LLMs: Anisotropy](https://nonasking.github.io/essays/anisotropy/en/): 2026-12. The letters of a sentence may be the same, but its meaning differs with where it was aimed and how far it carried. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/anisotropy/en.md)
 
 ## Optional
 
