@@ -4,6 +4,7 @@
 
 Personal essays, published via GitHub Pages: https://nonasking.github.io/essays/
 
+- **A Hitchhiker's Guide to Talking with Humans, Not LLMs: Anisotropy** (Korean only). [Korean](https://nonasking.github.io/essays/anisotropy/)
 - **The Age of Romance** [Korean](https://nonasking.github.io/essays/age-of-romance/) / [English](https://nonasking.github.io/essays/age-of-romance/en/)
 - **Marbles** [Korean](https://nonasking.github.io/essays/marbles/) / [English](https://nonasking.github.io/essays/marbles/en/)
 - **The Sieve and the Bowl** [Korean](https://nonasking.github.io/essays/sieve-and-bowl/) / [English](https://nonasking.github.io/essays/sieve-and-bowl/en/)

@@ -24,7 +24,7 @@
 - 서버실 / Server room: 「서버실의 불이 꺼지는 순간」에 이어 「서버실의 불이 꺼지지 않는 세상에서」. 뒤 글만 읽어도 된다.
 - 허기, 존재, 사이 / Hunger, Being, Between: 「존재」와 「사이」는 「무게와 매임: 허기에 대하여」와 전제를 공유한다. 각각 따로 읽을 수 있다.
 - 예민함, 체와 그릇 / Sensitivity, The Sieve and the Bowl: 「체와 그릇」은 「예민함」과 전제를 공유한다. 따로 읽을 수 있다.
-- 히치하이커 안내서 / Hitchhiker's Guide: 「그러하다의 갈래들」, 「가시거리」, 「흐린 말」 순서다. 말이 사람에게 닿는 방식에 대한 연작이다.
+- 히치하이커 안내서 / Hitchhiker's Guide: 「그러하다의 갈래들」, 「가시거리」, 「흐린 말」, 「이방성」 순서다. 말이 사람에게 닿는 방식에 대한 연작이다.
 
 ## 에세이 (한국어 원문, 게시순)
 
@@ -48,6 +48,7 @@
 - [체와 그릇](https://nonasking.github.io/essays/sieve-and-bowl/): 2026-11. 아가리로 들어온 것을 체가 가르고, 체는 그릇이 받친다. 그릇이 기울 때 일어나는 일. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/sieve-and-bowl/index.md)
 - [구슬치기](https://nonasking.github.io/essays/marbles/): 2026-11. 세 구슬 A, B, C. A가 B를 쳐서 B가 궤도에서 벗어났다. 그 뒤에 누가 누구에게 말하고 주고 덜어내는가. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/marbles/index.md)
 - [낭만의 시대](https://nonasking.github.io/essays/age-of-romance/): 2026-11. 어릴 때의 물음이 조용해지는 까닭과, 다시 물을 수 있게 된 시대에 대하여. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/age-of-romance/index.md)
+- [LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 이방성(異方性)](https://nonasking.github.io/essays/anisotropy/): 2026-12. 문장의 글자는 같아도 어디를 향했는지와 어디까지 울렸는지에 따라 뜻은 다르다. 한국어로만 있다. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/anisotropy/index.md)
 
 ## Essays (English, by publication date)
 
