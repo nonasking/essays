@@ -42,7 +42,7 @@ description: 쓸 수밖에 없는 것들 · Tasting Notes
 
 <div class="list-en" lang="en" markdown="1">
 
-- **[아이](./아이/)** (Korean only) <small>2026-12</small>
+- **[아이](./아이/en/)** <small>2026-12</small>
 - **[A Hitchhiker's Guide to Talking with Humans, Not LLMs: Anisotropy](./anisotropy/en/)** <small>2026-12</small>
 - **[The Age of Romance](./age-of-romance/en/)** <small>2026-11</small>
 - **[Marbles](./marbles/en/)** <small>2026-11</small>

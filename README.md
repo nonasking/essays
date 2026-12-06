@@ -4,7 +4,7 @@
 
 Personal essays, published via GitHub Pages: https://nonasking.github.io/essays/
 
-- **아이** (Korean only). [Korean](https://nonasking.github.io/essays/%EC%95%84%EC%9D%B4/)
+- **아이** [Korean](https://nonasking.github.io/essays/%EC%95%84%EC%9D%B4/) / [English](https://nonasking.github.io/essays/%EC%95%84%EC%9D%B4/en/)
 - **A Hitchhiker's Guide to Talking with Humans, Not LLMs: Anisotropy**. [Korean](https://nonasking.github.io/essays/anisotropy/) / [English](https://nonasking.github.io/essays/anisotropy/en/)
 - **The Age of Romance** [Korean](https://nonasking.github.io/essays/age-of-romance/) / [English](https://nonasking.github.io/essays/age-of-romance/en/)
 - **Marbles** [Korean](https://nonasking.github.io/essays/marbles/) / [English](https://nonasking.github.io/essays/marbles/en/)
