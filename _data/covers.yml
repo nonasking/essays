@@ -188,6 +188,16 @@ marbles:
 
 # 아직 이미지가 없는 글: being(존재), between(사이)
 
+anisotropy:
+  images:
+    - src: anisotropy.jpg
+      w: 1350
+      h: 1494
+      alt_ko: 투명한 방해석 결정 아래 글자 A가 둘로 겹쳐 보인다. 짙은 상은 검고 옅은 상은 붉다
+      alt_en: Through a clear calcite crystal the letter A appears twice, the darker image black and the fainter one red
+  credit_ko: '<a href="https://commons.wikimedia.org/wiki/File:Calcite_and_double_refraction_%28GeoDIL_number_-_670%29.jpg">Wikimedia Commons</a> - Twyla Baker'
+  credit_en: '<a href="https://commons.wikimedia.org/wiki/File:Calcite_and_double_refraction_%28GeoDIL_number_-_670%29.jpg">Wikimedia Commons</a> - Twyla Baker'
+
 아이:
   images:
     - src: 아이.jpg
