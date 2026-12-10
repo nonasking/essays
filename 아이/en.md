@@ -11,7 +11,7 @@ description: "아이"
 
 <small>*This essay was written with heavy use of AI. Exactly how is disclosed at the end.*</small>
 
-There was once a child. The child had compassion for everything that could be seen. The child liked to hold people. Only the child's own self was out of the child's sight, and so the child could not hold the child. So the child would ask everyone in sight to hold the child. People held the child and took the child's \* away with them. The child loved people, and people loved the \*. The \* the child gave was sometimes priced and sold. The child did not pass on all of the \*. When the child held out something hard to hold, people often took fright. The child shaped each thing before passing it on, so that the one receiving could hold it and carry it away.
+There was once a child. The child had compassion for everything that could be seen. The child liked to hold people. Only the child's own self was out of the child's sight, and so the child could not hold the child. So the child would ask everyone in sight to hold the child. People held the child and took the child's \* away with them. The child loved warmth, and people loved the \*. The \* the child gave was sometimes priced and sold. The child did not pass on all of the \*. When the child held out something hard to hold, people often took fright. The child shaped each thing before passing it on, so that the one receiving could hold it and carry it away.
 
 One day the child passed something on. People took fright. Names came to the child: trickster, lunatic, wanton. The child's words were called trickery, the child's craft a weapon, the child's embrace wantonness.
 
