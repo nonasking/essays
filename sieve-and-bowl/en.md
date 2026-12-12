@@ -47,7 +47,7 @@ The bowl supports the sieve. The body is the bowl.
 
 In one experiment eighteen people were kept awake for a day and shown faces. On the day without sleep they read more of the faces as threats.
 
-Put together the older experiments that kept people awake longer, and there is an order. Past one day, what is seen distorts. Past two days, things that are not there are seen and heard. Past three days, delusions come. With sleep, in many cases, it went back.
+Put together the older experiments that kept people awake longer, and there is an order. Past one day, what is seen distorts. Past two days, things that are not there are seen and heard. Past three days, things that are not there have bones. With sleep, in many cases, it went back.
 
 The bowl is what the sieve stands on. When the bowl is damaged, the sieve tilts.
 
