@@ -13,7 +13,7 @@ description: "Tangerine"
 
 'I want to give you a tangerine.'  
 There is no such thing as a free tangerine. Surely there is something I want.  
-What was it that I wanted?
+What is it that I want?
 
 ## Trade
 
@@ -63,10 +63,10 @@ The tangerine is planted in the ground. A tree grows. People sit in a circle, ea
 If it remains that the tangerine came from me, I am proud. But the tangerine I gave was itself picked from some tree. A tangerine leaves my hand at the moment I give it. With time it gets hard to tell whether that tangerine over there came from the one I gave.  
 You don't take it. It has spread to no one. A pity.
 
-## The thought
+## The extra
 
 What I want is not made of one thing alone.  
-If one tangerine, not taken, keeps coming to mind all night, then what I held out with it weighed as much as a night.  
+If one tangerine, not taken, keeps coming to mind all night, then the extra I held out with it weighed as much as a night.  
 A refusal reveals the thought laid on the tangerine.
 
 <small>*This essay was made from my words, refined together with an AI.*</small>
