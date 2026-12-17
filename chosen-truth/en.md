@@ -57,9 +57,9 @@ There were no dumplings in the house. The delivery took five and a half hours to
 
 A common yardstick for defining deception measures whether the face conveyed is true or false. What fails this yardstick is a lie.
 
-By that yardstick the latter case is not deception. Move the yardstick one space over. Is the solid left with the other person true? Conveying a true face with the intention that the other person come to have a wrong solid is paltering (Rogers et al. 2017). It is a branch of deception.
+By that yardstick the second case is not deception. Move the yardstick one space over. Is the solid left with the other person true? Conveying a true face with the intention that the other person come to have a wrong solid is paltering (Rogers et al. 2017). It is a branch of deception.
 
-That is, if the one who said "It took six hours" intended the hearer to come to have the solid 'dumplings that took six hours to make', it is paltering. Among chosen truths, the ones chosen with the intent to deceive are paltering.
+In the second case, if the intent was for the hearer to come to have the solid 'dumplings that took six hours to make', it is paltering. Whether there was an intent to deceive is the dividing line.
 
 The maxims of quantity can explain it. The hearer trusts that as much as is needed has been said, and fills in the rest. Paltering leans on that trust. It keeps the maxim of not saying what one believes to be false. It breaks the maxim to be as informative as is required. When a maxim is violated quietly, without show, it is in some cases liable to mislead (Grice 1975).
 
