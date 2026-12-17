@@ -13,7 +13,7 @@ description: "Tangerine"
 
 'I want to give you a tangerine.'  
 There is no such thing as a free tangerine. Surely there is something I want.  
-What was it that I wanted? How can I know?
+What was it that I wanted?
 
 ## Trade
 
@@ -33,7 +33,7 @@ You don't take it. How dare you.
 You say, "Thanks," and wink. How dare you.  
 You take it and give me back a whole box of tangerines. How dare you.  
 You take it and say, "Thank you very much. I'll bring you something good next time, too." How dare you.  
-In the three lines above, you took the tangerine and did not take the arrangement. I begrudge the tangerine, but that arrangement generally costs more than one tangerine.
+In the three lines above, you took the tangerine and did not take the arrangement. A waste of a tangerine.
 
 ## Gift
 
@@ -44,7 +44,7 @@ That the tangerine came from me has to remain. What I held out with the tangerin
 You don't take it. I'm hurt.  
 You take the tangerine and give me another tangerine on the spot. I'm hurt.  
 You take the tangerine and give me cookies on the spot. I'm hurt.  
-What I want from a gift is connection. The more it is another thing, given back at another time, the more it differs from what I gave. Fondness and things to talk about grow by as much as it differs. Fondness and things to talk about are what a relationship is made of. The more it is the same thing, and the sooner it comes, the closer it is to the repayment of a trade.
+What I want from a gift is connection. The more it is another thing, given back at another time, the more it differs from what I gave. Fondness and things to talk about grow by as much as it differs. Fondness and things to talk about are what a connection is made of. The more it is the same thing, and the sooner it comes, the closer it is to the repayment of a trade.
 
 ## Dāna (布施)
 
@@ -56,7 +56,7 @@ You eat it, grimace, and spit it out. A pity. What I wanted to become your happi
 
 ## Propagation
 
-'I want this to spread as widely as it can.'  
+'I want this to spread far and wide.'  
 You eat it and find it sweet. What I wanted has happened.  
 You split the tangerine and share it with someone else, and you both find it sweet. More of what I wanted has happened.  
 The tangerine is planted in the ground. A tree grows. People sit in a circle, eat the tangerines that grew on the tree, and find them sweet. More of what I wanted has happened.  
