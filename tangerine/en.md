@@ -44,7 +44,7 @@ That the tangerine came from me has to remain. What I held out with the tangerin
 You don't take it. I'm hurt.  
 You take the tangerine and give me another tangerine on the spot. I'm hurt.  
 You take the tangerine and give me cookies on the spot. I'm hurt.  
-What I want from a gift is connection. The more it is another thing, given back at another time, the more it differs from what I gave. Fondness and things to talk about grow by as much as it differs. Fondness and things to talk about are what a connection is made of. The more it is the same thing, and the sooner it comes, the closer it is to the repayment of a trade.
+The more it is another thing, given back at another time, the gladder I am.
 
 ## Dāna (布施)
 
