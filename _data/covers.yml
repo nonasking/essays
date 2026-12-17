@@ -209,3 +209,18 @@ anisotropy:
   name_en: a metamorphosis
   credit_ko: '사진: <a href="https://www.pexels.com/photo/37248160/">Sóc Năng Động</a>, Pexels'
   credit_en: 'Photo by <a href="https://www.pexels.com/photo/37248160/">Sóc Năng Động</a> on Pexels'
+
+chosen-truth:
+  images:
+    - src: chosen-truth-near.jpg
+      w: 1200
+      h: 1200
+      alt_ko: 지구에서 보이는 달의 앞면. 어둡고 매끈한 바다가 넓게 퍼져 있다
+      alt_en: The near side of the Moon, the side seen from Earth, with broad dark maria
+    - src: chosen-truth-far.jpg
+      w: 1200
+      h: 1200
+      alt_ko: 지구에서 보이지 않는 달의 뒷면. 바다가 거의 없고 크레이터로 덮여 있다
+      alt_en: The far side of the Moon, never seen from Earth, covered in craters with almost no maria
+  credit_ko: '달의 <a href="https://commons.wikimedia.org/wiki/File:Moon_nearside_LRO.jpg">앞면</a>과 <a href="https://commons.wikimedia.org/wiki/File:Moon_Farside_LRO.jpg">뒷면</a>. 달 정찰 궤도선(LRO) 사진을 이어 붙인 모자이크. NASA/GSFC/Arizona State University. 퍼블릭 도메인.'
+  credit_en: 'The <a href="https://commons.wikimedia.org/wiki/File:Moon_nearside_LRO.jpg">near side</a> and the <a href="https://commons.wikimedia.org/wiki/File:Moon_Farside_LRO.jpg">far side</a> of the Moon. Mosaics of Lunar Reconnaissance Orbiter images. NASA/GSFC/Arizona State University. Public domain.'
