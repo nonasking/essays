@@ -15,6 +15,7 @@ description: 쓸 수밖에 없는 것들 · Tasting Notes
 
 <div class="list-ko" lang="ko" markdown="1">
 
+- **[고른 진실](./chosen-truth/)** <small>2026-12</small>
 - **[귤](./tangerine/)** <small>2026-12</small>
 - **[아이](./아이/)** <small>2026-12</small>
 - **[LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 이방성(異方性)](./anisotropy/)** <small>2026-12</small>
@@ -43,6 +44,7 @@ description: 쓸 수밖에 없는 것들 · Tasting Notes
 
 <div class="list-en" lang="en" markdown="1">
 
+- **[Chosen Truth](./chosen-truth/en/)** <small>2026-12</small>
 - **[Tangerine](./tangerine/en/)** <small>2026-12</small>
 - **[아이](./아이/en/)** <small>2026-12</small>
 - **[A Hitchhiker's Guide to Talking with Humans, Not LLMs: Anisotropy](./anisotropy/en/)** <small>2026-12</small>
