@@ -42,9 +42,9 @@ You say, "Thanks. I'll bring you something good next time." What I wanted has ha
 You take the tangerine and, the next time we meet, give me cookies. More of what I wanted has happened.  
 That the tangerine came from me has to remain. What I held out with the tangerine is an invitation to a connection. A connection presupposes two. I would like you to be connected with me. For you to be connected with me through the tangerine, the tangerine and I have to be connected.  
 You don't take it. I'm hurt.  
-You take the tangerine and give me another tangerine on the spot. I'm hurt.  
-You take the tangerine and pay me for it on the spot. I'm hurt.  
-In the two lines above, you took the tangerine and did not take the invitation. The tangerine is left looking foolish.
+You take the tangerine and give me cookies on the spot. I'm hurt.  
+You take the tangerine and, the next time we meet, give me exactly one tangerine back. I'm hurt.  
+In the two lines above, you took the tangerine and paid off the invitation. The tangerine is left looking foolish.
 
 ## Dāna (布施)
 
