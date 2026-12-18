@@ -70,7 +70,9 @@
 <figure class="cover drawn {{ cover.script | split: '.' | first }}">
   <canvas role="img" width="{{ im.w }}" height="{{ im.h }}" style="--ar: {{ im.w | times: 1.0 | divided_by: im.h | round: 4 }}" aria-label="{% if page.lang == 'ko' %}{{ im.alt_ko | escape }}{% else %}{{ im.alt_en | escape }}{% endif %}"></canvas>
   <noscript><style>.cover.drawn canvas { display: none; }</style><img src="{{ '/assets/covers/' | append: im.src | relative_url }}" width="{{ im.w }}" height="{{ im.h }}" style="--ar: {{ im.w | times: 1.0 | divided_by: im.h | round: 4 }}" alt="{% if page.lang == 'ko' %}{{ im.alt_ko | escape }}{% else %}{{ im.alt_en | escape }}{% endif %}"></noscript>
+{%- if cover.name_ko or cover.credit_ko %}
   <figcaption>{% if page.lang == 'ko' %}{% if cover.name_ko %}<span class="cover-name">{{ cover.name_ko }}</span>{% endif %}{{ cover.credit_ko }}{% else %}{% if cover.name_en %}<span class="cover-name">{{ cover.name_en }}</span>{% endif %}{{ cover.credit_en }}{% endif %}</figcaption>
+{%- endif %}
 </figure>
 <script src="{{ '/assets/covers/' | append: cover.script | relative_url }}?v={{ build }}" defer></script>
 {%- else %}
