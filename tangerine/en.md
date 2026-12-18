@@ -1,15 +1,18 @@
 ---
-title: "Tangerine"
+title: "A Hitchhiker's Guide to Talking with Humans, Not LLMs: Tangerine"
 permalink: /tangerine/en/
 lang: en
 description: "Tangerine"
 ---
 
-# Tangerine
+# A Hitchhiker's Guide to Talking with Humans, Not LLMs: Tangerine
 
 <small>[nonasking](https://github.com/nonasking) · 2026-12 · [한국어판](../)</small>
 
 <small>*This essay was written with heavy use of AI. Exactly how is disclosed at the end.*</small>
+
+> The same words can wear a person's heart down or smooth it over.  
+> This is a guide to talking with someone who has one.
 
 'I want to give you a tangerine.'  
 There is no such thing as a free tangerine. Surely there is something I want.  
@@ -66,7 +69,7 @@ You don't take it. It has spread to no one. A pity.
 ## The extra
 
 What I want is not made of one thing alone.  
-If one tangerine, not taken, keeps coming to mind all night, then the extra I held out with it weighed as much as a night.  
+If one tangerine left in my hand keeps coming to mind all night, then the extra I held out with it weighed as much as a night.  
 A refusal reveals the thought laid on the tangerine.
 
 <small>*This essay was made from my words, refined together with an AI.*</small>

@@ -5,7 +5,7 @@
 Personal essays, published via GitHub Pages: https://nonasking.github.io/essays/
 
 - **Chosen Truth** [Korean](https://nonasking.github.io/essays/chosen-truth/) / [English](https://nonasking.github.io/essays/chosen-truth/en/)
-- **Tangerine** [Korean](https://nonasking.github.io/essays/tangerine/) / [English](https://nonasking.github.io/essays/tangerine/en/)
+- **A Hitchhiker's Guide to Talking with Humans, Not LLMs: Tangerine**. [Korean](https://nonasking.github.io/essays/tangerine/) / [English](https://nonasking.github.io/essays/tangerine/en/)
 - **아이** [Korean](https://nonasking.github.io/essays/%EC%95%84%EC%9D%B4/) / [English](https://nonasking.github.io/essays/%EC%95%84%EC%9D%B4/en/)
 - **A Hitchhiker's Guide to Talking with Humans, Not LLMs: Anisotropy**. [Korean](https://nonasking.github.io/essays/anisotropy/) / [English](https://nonasking.github.io/essays/anisotropy/en/)
 - **The Age of Romance** [Korean](https://nonasking.github.io/essays/age-of-romance/) / [English](https://nonasking.github.io/essays/age-of-romance/en/)
