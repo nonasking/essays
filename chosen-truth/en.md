@@ -88,9 +88,7 @@ By choosing cells, one can blur the truth.
 
 One can be faithful to the truth by as much as the cells are even.
 
-Of the cells, one sees as much as one knows.
-
-What is seen can be chosen.
+By as much as one knows, the cells can be chosen.
 
 <small>*In Korean, the word for "chosen" (고른) also means "even."*</small>
 
