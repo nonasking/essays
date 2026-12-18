@@ -76,7 +76,7 @@ People draw the line differently as to which of these cells must be filled for i
 
 ## Asymmetry
 
-Unlike a lie, paltering conveys a face that is true. A lie can be told apart by whether the face conveyed is true or false. Whether the face conveyed is true can be settled by the speaker and by the hearer alike. The intent is known only to the speaker. Because the face conveyed is true, the excuse 'it was not a lie' stands. It is the other person who built a wrong solid out of a true face. The words that pass that responsibility to the other person are 'you just misunderstood'.
+Unlike a lie, paltering conveys a face that is true. A lie can be told apart by whether the face conveyed is true or false. Whether the face conveyed is true can be settled by the speaker and by the hearer alike. The intent is known only to the speaker. Because the face conveyed is true, the excuse 'it was not a lie' stands. It is the other person who built a wrong solid out of a true face. The word that passes that responsibility to the other person is 'misunderstanding'.
 
 Yet even if what gets conveyed in words is a face, what is expected to be conveyed is the solid. The speaker looks at the face, and the receiver looks at the solid. A face is not received as a face alone. The receiver has already built a solid with that face. What they have is that solid. Taking out the face alone and inspecting it is possible only on the side that conveyed it. Those who paltered judged it to be better than lying, and those who learned they had been deceived judged it to be the same as lying (Rogers et al. 2017). The same thing is judged differently because the unit of inspection is different.
 
