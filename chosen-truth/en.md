@@ -21,13 +21,13 @@ The examples all belong to this table. The words on the surface are in double qu
 
 "It was last year that I caught the shrimp for the salted shrimp in these dumplings. The shrimp was named Sea-Monkey, and I'd grown very attached to it. I grew the chives myself, too. The chives loved the sun so much that I kept them by the window, and... (abridged)"
 
-People rarely speak this way. Nor is it recommended.
+People rarely speak this way.
 
 The maxims of conversation recommend choosing what one says to fit the occasion. Two of them deal with quantity. "Make your contribution as informative as is required (for the current purposes of the exchange)." "Do not make your contribution more informative than is required." When too much is said, the hearer takes the excess to have some point, and may be misled by it (Grice 1975). Saying everything is not the norm. Saying as much as is needed is the custom. How much is needed differs from occasion to occasion.
 
-A chosen truth is what is said by choosing, from among things that are true, what fits the occasion. Choosing which truths to tell, and in what order, is the basis of conversation.
+Choosing which truths to tell, and in what order, is the basis of conversation. A chosen truth is what is said by choosing, from among things that are true, what fits the occasion.
 
-## The Solid and Its Faces
+## The Face and the Solid
 
 "What kind of dish is this?"
 
@@ -41,9 +41,9 @@ The one asking brought over the flour that went into the wrappers. "I rolled out
 
 The one asking is on a diet. "It's probably about 500 kcal a plate."
 
-An object is a solid with many faces. Its hearers stand around it, each in a different place. Because they stand in different places, the face before each of them is different. Perception grasps part of the object. Speech conveys part of that perception in language. It is hard to fit every face of an object into words. The speaker estimates where around the object the other person is sitting, and chooses a face to convey.
+An object is a solid with many faces. People stand around it, each in a different place. Because they stand in different places, the face before each of them is different. Perception grasps part of the object. Speech conveys part of that perception in language. Since it is filtered again at each step, it is hard to fit every face of an object into words. The speaker measures the arrangement of where they stand, the object, and the hearer, and chooses a face to convey.
 
-But what the hearer expects to hear is the solid. The hearer takes the face received and builds a solid. The remaining faces needed to make the solid are filled in by the hearer. The words conveyed are a face. What is left with the hearer is the solid built that way.
+What is conveyed in words is a face. What the hearer expects to receive is the solid. The hearer takes the face received and builds a solid. The remaining faces needed to make the solid are filled in by the hearer. What is left with the hearer is the solid built that way.
 
 ## Paltering
 
@@ -51,17 +51,17 @@ But what the hearer expects to hear is the solid. The hearer takes the face rece
 
 Take two cases.
 
-There were store-bought dumplings in the freezer. Taking them out and steaming them took thirty minutes. The face conveyed is false. It is a lie. It is deception.
+There were store-bought dumplings in the house. Steaming them took thirty minutes. The face conveyed is false. It is a lie. It is deception.
 
-There were no dumplings in the house. The delivery took five and a half hours to arrive. Taking them out and steaming them took thirty minutes. The face conveyed is true. It is not a lie. Is it deception?
+There were no dumplings in the house. The delivery took five and a half hours to arrive. Steaming them took thirty minutes. The face conveyed is true. It is not a lie. Is it deception?
 
 A common yardstick for defining deception measures whether the face conveyed is true or false. What fails this yardstick is a lie.
 
-By that yardstick the second case is not deception. Move the yardstick one space over. Is the solid left with the other person true? Conveying a true face with the intention that the other person come to have a wrong solid is paltering (Rogers et al. 2017). It is a branch of deception.
-
-In the second case, if the intent was for the hearer to come to have the solid 'dumplings that took six hours to make', it is paltering. Whether there was an intent to deceive is the dividing line.
+By that yardstick the second case is not deception. Move the yardstick one space over. Is the solid left with the other person true? Conveying a true face with the intention that the other person come to have a wrong solid is deception. It is called paltering (Rogers et al. 2017).
 
 The maxims of quantity can explain it. The hearer trusts that as much as is needed has been said, and fills in the rest. Paltering leans on that trust. It keeps the maxim of not saying what one believes to be false. It breaks the maxim to be as informative as is required. When a maxim is violated quietly, without show, it is in some cases liable to mislead (Grice 1975).
+
+In the second case, if it was said in the hope that the hearer would take them to be 'dumplings that took six hours to make', it is paltering.
 
 ## Three Cells
 
@@ -75,9 +75,9 @@ People draw the line differently as to which of these cells must be filled for i
 
 ## Asymmetry
 
-Where paltering differs from lying is that the face conveyed is true. Once the face conveyed is found to be false, a lie is a lie even if the solid it was meant to give was not wrong. In paltering the face conveyed is true, so it is easier to talk one's way out of than a lie.
+Unlike a lie, paltering conveys a face that is true. A lie can be told apart by whether the face conveyed is true or false. Whether the face conveyed is true can be settled by the speaker and by the hearer alike. The intent is known only to the speaker. Because the face conveyed is true, the excuse 'it was not a lie' stands. It is the other person who built a wrong solid out of a true face. The words that pass that responsibility to the other person are 'you just misunderstood'.
 
-Yet even if what gets conveyed in words is a face, what is expected to be conveyed is the solid. The speaker looks at the face, and the receiver looks at the solid. A face is not received as a face alone. The receiver has already built a solid with that face, and what they have now is that solid. Taking out the face alone and inspecting it can be done only on the side that handed it over. Those who paltered judged it to be better than lying, and those who learned they had been deceived judged it to be the same as lying (Rogers et al. 2017). The same thing is judged differently because the unit of inspection is different.
+Yet even if what gets conveyed in words is a face, what is expected to be conveyed is the solid. The speaker looks at the face, and the receiver looks at the solid. A face is not received as a face alone. The receiver has already built a solid with that face. What they have is that solid. Taking out the face alone and inspecting it is possible only on the side that conveyed it. Those who paltered judged it to be better than lying, and those who learned they had been deceived judged it to be the same as lying (Rogers et al. 2017). The same thing is judged differently because the unit of inspection is different.
 
 ## Closing
 
