@@ -211,6 +211,15 @@ anisotropy:
   credit_ko: '사진: <a href="https://www.pexels.com/photo/37248160/">Sóc Năng Động</a>, Pexels'
   credit_en: 'Photo by <a href="https://www.pexels.com/photo/37248160/">Sóc Năng Động</a> on Pexels'
 
+tangerine:
+  images:
+    - src: tangerine.jpg
+      w: 1440
+      h: 960
+      alt_ko: 검은 바탕 앞에서 두 손이 귤 하나를 사이에 두고 감싸 쥐고 있다. 왼쪽에서 온 손은 아래에서 받치고, 오른쪽에서 온 손은 위에서 덮는다
+      alt_en: Against a black ground, two hands hold one tangerine between them. The hand from the left cups it from below; the hand from the right covers it from above
+  # 저자의 그림이다. 캡션은 「구슬치기」, 「고른 진실」처럼 두지 않았다. shots 의 /tangerine/ 에 있다.
+
 chosen-truth:
   script: cube.js
   images:
