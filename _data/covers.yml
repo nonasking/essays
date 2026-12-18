@@ -219,4 +219,4 @@ chosen-truth:
       h: 1200
       alt_ko: 꼭짓점 쪽에서 똑바로 본 정육면체의 선 그림. 육각형에 바퀴살 여섯 개로 보인다. 끌면 돈다
       alt_en: A line drawing of a cube seen straight down one corner, so that it looks like a hexagon with six spokes. Drag it and it turns
-  # 그림 밑 캡션은 두지 않는다(저자 결정). 이름은 입방체(立方體), 立方體, a cube 로 shots 의 /cube/ 에 있다.
+  # 그림 밑 캡션은 두지 않는다(저자 결정). 이름은 立方體(영문 立方體, a cube)로 shots 의 /cube/ 에 있다.
