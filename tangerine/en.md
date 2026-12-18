@@ -27,7 +27,7 @@ You take the tangerine and don't give me that something. I've been cheated.
 
 'I bestow this on you. I want you to take it and, through it, look up at me.'  
 You say, "Thank you very much," and bow your head to me. What I wanted has happened.  
-You say, "Thank you very much," and bow your head to me. Without a word I take the tangerine out of your hand and peel it. "I can do it myself," you are saying, and I put it in your mouth. What I wanted has happened. It is paternalism.  
+You say, "Thank you very much," and bow your head to me. Without a word I take the tangerine out of your hand and peel it. "I can do it myself," you are saying, and I take hold of your cheeks and put it in your mouth. What I wanted has happened. It is paternalism.  
 That the tangerine came from me has to remain. What I held out with the tangerine is an arrangement with me on the upper side. An arrangement presupposes two. You have to look up at me. For you to look up at me through the tangerine, the tangerine and I have to reach you joined together.  
 You don't take it. How dare you.  
 You say, "Thanks," and wink. How dare you.  
@@ -43,16 +43,16 @@ You take the tangerine and, the next time we meet, give me cookies. More of what
 That the tangerine came from me has to remain. What I held out with the tangerine is an invitation to a connection. A connection presupposes two. I would like you to be connected with me. For you to be connected with me through the tangerine, the tangerine and I have to be connected.  
 You don't take it. I'm hurt.  
 You take the tangerine and give me another tangerine on the spot. I'm hurt.  
-You take the tangerine and give me cookies on the spot. I'm hurt.  
-The more it is another thing, given back at another time, the gladder I am.
+You take the tangerine and pay me for it on the spot. I'm hurt.  
+In the two lines above, you took the tangerine and did not take the invitation. The tangerine is left looking foolish.
 
 ## Dāna (布施)
 
 'I want you to be happy through this.'  
 You eat it and find it sweet. What I wanted has happened.  
 Whether it remains that the tangerine came from me does not matter.  
-You don't take it. A pity. What I wanted to become your happiness did not become happiness.  
-You eat it, grimace, and spit it out. A pity. What I wanted to become your happiness seems to have become something unpleasant.
+You don't take it. It saddens me. What I wanted to become your happiness did not become happiness.  
+You eat it, grimace, and spit it out. It saddens me. What I wanted to become your happiness seems to have become something unpleasant.
 
 ## Propagation
 
@@ -60,7 +60,7 @@ You eat it, grimace, and spit it out. A pity. What I wanted to become your happi
 You eat it and find it sweet. What I wanted has happened.  
 You split the tangerine and share it with someone else, and you both find it sweet. More of what I wanted has happened.  
 The tangerine is planted in the ground. A tree grows. People sit in a circle, eat the tangerines that grew on the tree, and find them sweet. More of what I wanted has happened.  
-If it remains that the tangerine came from me, I am proud. But the tangerine I gave was itself picked from some tree. A tangerine leaves my hand at the moment I give it. With time it gets hard to tell whether that tangerine over there came from the one I gave.  
+If it remains that the tangerine came from me, I am proud. But the tangerine I gave was itself picked from some tree. A tangerine leaves my hand at the moment I give it.  
 You don't take it. It has spread to no one. A pity.
 
 ## The extra
