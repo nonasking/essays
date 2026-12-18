@@ -29,8 +29,6 @@ Choosing which truths to tell, and in what order, is the basis of conversation. 
 
 ## The Face and the Solid
 
-"What kind of dish is this?"
-
 The one asking is a cook. "The heat comes from Cheongyang chilies, and shiitake brings out the umami."
 
 The one asking can't eat spicy food. "It's spicy."
