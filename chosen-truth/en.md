@@ -1,15 +1,18 @@
 ---
-title: "Chosen Truth"
+title: "A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Truth"
 permalink: /chosen-truth/en/
 lang: en
 description: "A chosen truth is what is said by choosing, from among things that are true, what fits the occasion."
 ---
 
-# Chosen Truth
+# A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Truth
 
 <small>[nonasking](https://github.com/nonasking) · 2026-12 · [한국어판](../)</small>
 
 <small>*This essay was written with heavy use of AI. Exactly how is disclosed at the end.*</small>
+
+> The same words can wear a person's heart down or smooth it over.  
+> This is a guide to talking with someone who has one.
 
 A plate of dumplings is set on the table. The other person sits down and asks, "What kind of dish is this?"
 

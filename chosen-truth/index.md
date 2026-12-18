@@ -1,15 +1,18 @@
 ---
-title: 고른 진실
+title: "LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 고른 진실"
 permalink: /chosen-truth/
 lang: ko
 description: 참인 것들 가운데 자리에 맞게 골라서 말한 것이 고른 진실이다.
 ---
 
-# 고른 진실
+# LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 고른 진실
 
 <small>[nonasking](https://github.com/nonasking) · 2026-12 · [English version](./en/)</small>
 
 <small>*작성 과정에 AI를 깊이 활용한 글입니다. 정확히 어떻게였는지는 글 끝에 밝혀 두었습니다.*</small>
+
+> 같은 말로도 상대의 마음을 깎을 수도 있고 어루만질 수도 있다.  
+> 이 글은 마음이 있는 상대와 이야기하기 위한 안내서이다.
 
 상에 만두 한 접시를 차린다. 상대가 상에 앉으며 묻는다. "어떤 음식인가요?"
 
