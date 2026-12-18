@@ -77,13 +77,19 @@ Unlike a lie, paltering conveys a face that is true. A lie can be told apart by 
 
 Yet even if what gets conveyed in words is a face, what is expected to be conveyed is the solid. The speaker looks at the face, and the receiver looks at the solid. A face is not received as a face alone. The receiver has already built a solid with that face. What they have is that solid. Taking out the face alone and inspecting it is possible only on the side that conveyed it. Those who paltered judged it to be better than lying, and those who learned they had been deceived judged it to be the same as lying (Rogers et al. 2017). The same thing is judged differently because the unit of inspection is different.
 
-## Closing
+## Chosen Truth
 
-Leave out or cover some of the three cells, and whether it is deception can blur.
+Words whose cells are all even are rare.
 
-One can be faithful to the truth by as many cells as one knows, and one can hide the truth by as many cells as one knows.
+By choosing cells, one can blur the truth.
 
-Choice grows clearer by as much as one knows.
+One can be faithful to the truth by as much as the cells are even.
+
+Of the cells, one sees as much as one knows.
+
+What is seen can be chosen.
+
+<small>*In Korean, the word for "chosen" (고른) also means "even."*</small>
 
 ## References
 
