@@ -1,18 +1,15 @@
 ---
-title: "A Hitchhiker's Guide to Talking with Humans, Not LLMs: Tangerine"
+title: "Tangerine"
 permalink: /tangerine/en/
 lang: en
 description: "Tangerine"
 ---
 
-# A Hitchhiker's Guide to Talking with Humans, Not LLMs: Tangerine
+# Tangerine
 
 <small>[nonasking](https://github.com/nonasking) · 2026-12 · [한국어판](../)</small>
 
 <small>*This essay was written with heavy use of AI. Exactly how is disclosed at the end.*</small>
-
-> The same words can wear a person's heart down or smooth it over.  
-> This is a guide to talking with someone who has one.
 
 'I want to give you a tangerine.'  
 There is no such thing as a free tangerine. Surely there is something I want.  
