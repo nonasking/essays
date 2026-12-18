@@ -25,7 +25,7 @@ People rarely speak this way.
 
 The maxims of conversation recommend choosing what one says to fit the occasion. Two of them deal with quantity. "Make your contribution as informative as is required (for the current purposes of the exchange)." "Do not make your contribution more informative than is required." When too much is said, the hearer takes the excess to have some point, and may be misled by it (Grice 1975). Saying everything is not the norm. Saying as much as is needed is the custom. How much is needed differs from occasion to occasion.
 
-Choosing which truths to tell, and in what order, is the basis of conversation. A chosen truth is what is said by choosing, from among things that are true, what fits the occasion.
+Choosing what to set out, and in what order, is the basis of hosting. A chosen truth is what is said by choosing, from among things that are true, what fits the occasion.
 
 ## The Face and the Solid
 
@@ -57,7 +57,7 @@ A common yardstick for defining deception measures whether the face conveyed is 
 
 By that yardstick the second case is not deception. Move the yardstick one space over. Is the solid left with the other person true? Conveying a true face with the intention that the other person come to have a wrong solid is deception. It is called paltering (Rogers et al. 2017).
 
-The maxims of quantity can explain it. The hearer trusts that as much as is needed has been said, and fills in the rest. Paltering leans on that trust. It keeps the maxim of not saying what one believes to be false. It breaks the maxim to be as informative as is required. When a maxim is violated quietly, without show, it is in some cases liable to mislead (Grice 1975).
+In terms of the maxims of quantity, it goes like this. The hearer trusts that as much as is needed has been said, and fills in the rest. Paltering leans on that trust. It keeps the maxim of not saying what one believes to be false. It breaks the maxim to be as informative as is required. When a maxim is violated quietly, without show, it is in some cases liable to mislead (Grice 1975).
 
 In the second case, if it was said in the hope that the hearer would take them to be 'dumplings that took six hours to make', it is paltering.
 
