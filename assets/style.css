@@ -1,8 +1,9 @@
+/* 강조색은 청동. shots의 납빛(#525b66)과 색상이 정확히 맞은편(33도와 213도)이다 */
 :root {
   --paper: #fbfaf6;
   --ink: #211f1c;
   --muted: #7c766c;
-  --accent: #94402f;
+  --accent: #7b5424;
   --rule: #e6e2d8;
 }
 
@@ -11,7 +12,7 @@
     --paper: #171614;
     --ink: #d9d5cc;
     --muted: #8d877c;
-    --accent: #c97f66;
+    --accent: #d0a97a;
     --rule: #2c2a26;
   }
 }
