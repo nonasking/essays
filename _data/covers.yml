@@ -4,10 +4,11 @@
 # 그래서 이미지를 바꿔도 본문 박제(timestamps/)에는 영향이 없다.
 #
 # images: 파일은 assets/covers/ 아래. w, h는 픽셀 크기(레이아웃 흔들림 방지). 여러 장이면 나란히 놓는다.
-# script: 있으면 사진 대신 움직이는 그림(캔버스)을 그 스크립트로 그린다. 이때 images의 첫 장은 og:image와 스크립트가 꺼진 화면에 쓴다.
-#   캡션(credit)은 없어도 된다. 멈춤/재생 단추는 캡션 자리(그림 아래 가운데)에, 격자를 켜고 끄는 눈 단추는 그림 오른쪽 위에 놓인다.
+# script: 있으면 사진 대신 스크립트가 캔버스에 그린다. 이때 images의 첫 장은 og:image와 스크립트가 꺼진 화면에 쓴다.
+#   marbles.js(「구슬치기」): 캡션(credit)은 없어도 된다. 멈춤/재생 단추는 캡션 자리(그림 아래 가운데)에, 격자를 켜고 끄는 눈 단추는 그림 오른쪽 위에 놓인다.
+#   그 밖의 스크립트(cube.js, 「고른 진실」): 단추가 없다. 틀의 비율은 images 첫 장의 w, h를 따르고, 스크립트 이름(cube)이 틀의 이름이 된다. 캡션은 사진과 같다.
 # credit_ko / credit_en: 그림 밑 캡션. HTML 링크를 쓸 수 있다.
-# name_ko / name_en: 저자가 그림에 붙인 이름(있을 때만). 캡션 첫 줄, 출처 위에 놓인다. 사진 그림에만 쓴다.
+# name_ko / name_en: 저자가 그림에 붙인 이름(있을 때만). 캡션 첫 줄, 출처 위에 놓인다. 「구슬치기」의 틀에는 쓰지 않는다.
 #   작품 제목 부호(〈 〉)는 쓰지 않는다. 사진가가 붙인 제목처럼 보이지 않게, 글이 그 그림을 부르는 말로 둔다.
 
 server-room:
@@ -211,13 +212,12 @@ anisotropy:
   credit_en: 'Photo by <a href="https://www.pexels.com/photo/37248160/">Sóc Năng Động</a> on Pexels'
 
 chosen-truth:
+  script: cube.js
   images:
-    - src: chosen-truth.jpg
-      w: 2000
-      h: 1020
-      alt_ko: 검은 바탕에 나란히 놓인 두 달. 왼쪽은 어둡고 매끈한 바다가 퍼진 앞면, 오른쪽은 크레이터로 덮인 뒷면이다
-      alt_en: Two moons side by side on black. On the left the near side with its broad dark maria, on the right the far side covered in craters
-  name_ko: 이면(裏面)
-  name_en: 裏面, the other side
-  credit_ko: '사진: NASA/GSFC/Arizona State University'
-  credit_en: 'Photo by NASA/GSFC/Arizona State University'
+    - src: chosen-truth-cube.png
+      w: 1800
+      h: 1200
+      alt_ko: 꼭짓점 쪽에서 똑바로 본 정육면체의 선 그림. 육각형에 바퀴살 여섯 개로 보인다. 끌면 돈다
+      alt_en: A line drawing of a cube seen straight down one corner, so that it looks like a hexagon with six spokes. Drag it and it turns
+  name_ko: 입방체(立方體)
+  name_en: 立方體, a cube

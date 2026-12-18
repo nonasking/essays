@@ -193,6 +193,22 @@ img {
   color: var(--ink);
 }
 
+/* 스크립트가 그리는 대표 그림 가운데 단추 없이 손으로만 다루는 것(「고른 진실」의 입방체). 크기는 사진과 같은 규칙.
+   도형 위에서 시작한 손가락만 도형을 돌리고, 나머지는 쪽을 넘긴다 */
+.cover.drawn canvas {
+  display: block;
+  margin: 0 auto;
+  width: min(100%, calc(100vh * var(--ar, 10)));
+  width: min(100%, calc(100svh * var(--ar, 10)));
+  height: auto;
+  aspect-ratio: var(--ar);
+  touch-action: pan-y;
+  cursor: grab;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
 /* 움직이는 대표 그림(「구슬치기」). 본문 폭 그대로, 2:1. 구슬 위에서 시작한 손가락만 구슬을 끌고, 나머지는 쪽을 넘긴다 */
 .cover.marbles canvas {
   display: block;
