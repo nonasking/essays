@@ -22,7 +22,7 @@
 
 - 향일성 연작 / Heliotropism series: 「향일성」, 「변광성」, 「간섭」, 「점화」 순서로 읽는다. 뒤 편이 앞 편의 개념을 전제로 한다. 「정역학과 동역학으로서의 미학에 대하여」는 같은 전제를 공유하지만 따로 읽을 수 있다.
 - 서버실 / Server room: 「서버실의 불이 꺼지는 순간」에 이어 「서버실의 불이 꺼지지 않는 세상에서」. 뒤 글만 읽어도 된다.
-- 허기, 존재, 사이 / Hunger, Being, Between: 「존재」와 「사이」는 「무게와 매임: 허기에 대하여」와 전제를 공유한다. 각각 따로 읽을 수 있다.
+- 허기, 존재, 사이, 외삽 / Hunger, Being, Between, Extrapolation: 「존재」, 「사이」, 「외삽」은 「무게와 매임: 허기에 대하여」와 전제를 공유한다. 각각 따로 읽을 수 있다.
 - 예민함, 체와 그릇 / Sensitivity, The Sieve and the Bowl: 「체와 그릇」은 「예민함」과 전제를 공유한다. 따로 읽을 수 있다.
 - 히치하이커 안내서 / Hitchhiker's Guide: 「그러하다의 갈래들」, 「가시거리」, 「흐린 말」, 「이방성」, 「고른 진실」 순서다. 말이 사람에게 닿는 방식에 대한 연작이다.
 
@@ -52,6 +52,7 @@
 - [아이](https://nonasking.github.io/essays/%EC%95%84%EC%9D%B4/): 2026-12. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/%EC%95%84%EC%9D%B4/index.md)
 - [귤](https://nonasking.github.io/essays/tangerine/): 2026-12. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/tangerine/index.md)
 - [LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 고른 진실](https://nonasking.github.io/essays/chosen-truth/): 2026-12. 참인 것들 가운데 자리에 맞게 골라서 말한 것이 고른 진실이다. 그 가운데 속일 의도로 고른 것, 팰터링에 대하여. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/chosen-truth/index.md)
+- [외삽](https://nonasking.github.io/essays/extrapolation/): 2026-12. 외삽은 보이지 않는 것을 그린다. 한국어로만 있다. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/extrapolation/index.md)
 
 ## Essays (English, by publication date)
 
