@@ -204,9 +204,9 @@ anisotropy:
     - src: 아이.png
       w: 1800
       h: 1404
-      alt_ko: 검은 바탕에 굵기가 같은 흰 선으로 그린 무늬. 네 꼭짓점에서 줄기 넷이 들어와 크게 감기고, 끝이 둥글게 말린 크고 작은 가지들이 화면을 빈 곳 없이 채운다
-      alt_en: A pattern in white lines of a single width on black. Four stems come in from the four corners and wind into large coils, and branches large and small, each curled to a round tip, fill the picture with no open space
-  # 저자의 그림이다. 그림 밑 캡션은 「고른 진실」처럼 두지 않는다(저자 결정). 이름은 優華(영문판도 같다)로 shots 의 /uhwa/ 에 있다. 여기에는 흑백을 뒤집어 걸었다(저자 결정). shots 의 그림은 흰 바탕에 검은 무늬다.
+      alt_ko: 흰 바탕에 굵기가 같은 검은 선으로 그린 무늬. 네 꼭짓점에서 줄기 넷이 들어와 크게 감기고, 끝이 둥글게 말린 크고 작은 가지들이 화면을 빈 곳 없이 채운다
+      alt_en: A pattern in black lines of a single width on white. Four stems come in from the four corners and wind into large coils, and branches large and small, each curled to a round tip, fill the picture with no open space
+  # 저자의 그림이다. 그림 밑 캡션은 「고른 진실」처럼 두지 않는다(저자 결정). 이름은 優華(영문판도 같다)로 shots 의 /uhwa/ 에 있다.
 
 tangerine:
   images:
