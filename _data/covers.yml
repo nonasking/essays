@@ -201,15 +201,12 @@ anisotropy:
 
 아이:
   images:
-    - src: 아이.jpg
-      w: 1440
-      h: 960
-      alt_ko: 어두운 배경 앞에서 잔털 난 고사리 순이 나선으로 말려 있고, 그 안에 작은 순들이 말려 있다
-      alt_en: A fern fiddlehead curled into a spiral against a dark background, with smaller curls folded inside
-  name_ko: 어떤 우화
-  name_en: a metamorphosis
-  credit_ko: '사진: <a href="https://www.pexels.com/photo/37248160/">Sóc Năng Động</a>, Pexels'
-  credit_en: 'Photo by <a href="https://www.pexels.com/photo/37248160/">Sóc Năng Động</a> on Pexels'
+    - src: 아이.png
+      w: 1800
+      h: 1404
+      alt_ko: 흰 바탕에 굵기가 같은 검은 선으로 그린 무늬. 네 꼭짓점에서 줄기 넷이 들어와 크게 감기고, 끝이 둥글게 말린 크고 작은 가지들이 화면을 빈 곳 없이 채운다
+      alt_en: A pattern in black lines of a single width on white. Four stems come in from the four corners and wind into large coils, and branches large and small, each curled to a round tip, fill the picture with no open space
+  # 저자의 그림이다. 그림 밑 캡션은 「고른 진실」처럼 두지 않는다(저자 결정). 이름은 優華(영문판도 같다)로 shots 의 /uhwa/ 에 있다.
 
 tangerine:
   images:
