@@ -69,4 +69,4 @@ What I want is not made of one thing alone.
 If one tangerine left in my hand keeps coming to mind all night, then the extra I held out with it weighed as much as a night.  
 A refusal reveals the thought laid on the tangerine.
 
-<small>*This essay was made from my words, refined together with an AI.*</small>
+<small>*This essay was written out of the records of conversations with an AI, through dialectical engagement between me and the machine, typed with the AI's borrowed hands.*</small>
