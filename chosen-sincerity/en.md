@@ -16,34 +16,34 @@ description: "A chosen sincerity is what is put out by choosing from among feeli
 
 Someone sits down at the table. The one who set it brings out dumplings and says,  
 "It took six hours."  
-Behind, a delivery receipt and a bag are in view. The one seated picks up a dumpling and eats it.  
+Behind, a bag with a delivery receipt stuck to it is in view. The one seated picks up a dumpling and eats it.  
 The clumsy lie is funny. Having the table set is something to be thankful for. The dumpling tastes bad.  
 The thanks is what gets taken out. "Thank you. I'll enjoy them."
 
-This is the same table as in [Chosen Truth](../../chosen-truth/en/). That essay followed the words of the one who set the table. Here it is feelings that are followed, first those of the one eating. Words on the surface are in double quotation marks, words said inwardly are in single ones, and facial expressions are in braces.
+This is the same table as in [Chosen Truth](../../chosen-truth/en/). That essay followed the words of the one who set the table. Here it is feelings that are followed. Words on the surface are in double quotation marks, words said inwardly are in single ones, and signals (nonverbal and paralinguistic) are in braces.
 
 ## All at Once
 
-Feelings toward an object are many. The wider the bandwidth, the more is felt. That many are felt does not make only some of them sincere.  
-Looking at one person, love and resentment come up together. The more feelings differ in brightness and saturation, the more it seems a contradiction for several of them to settle on one object. But contradiction does not come from the colors merely being different. The more two feelings exclude each other in hue and direction, the more room they take up in the heart. That size is what makes them heavy to carry. A double-edged sword is harder to hold close than a single-edged one. Contradiction is a misreading of that heaviness.  
-Opposed feelings can all be sincere. Contradiction arises between propositions. Feelings are not true or false. They are only sincere or feigned. That happiness and sadness come at the same time, not by turns, has been measured (Larsen & McGraw 2011).
+Sincere feelings can be many. The wider the bandwidth, the more feelings are felt.  
+One object is loved and resented. The more feelings differ in brightness and saturation, the more it seems like a contradiction for several of them to settle on one object. But that is a misreading of heaviness. The more two feelings exclude each other in hue and direction, the more room they take up in the heart. A double-edged sword is heavier to hold close than a single-edged one.  
+Contradiction arises between propositions. Feelings are not true or false. They are only sincere or feigned. That happiness and sadness come at the same time, not by turns, has been measured (Larsen & McGraw 2011).
 
 ## Chosen Sincerity
 
-Conveying opposed feelings confuses the one receiving them. Words express feeling, and they are also a way of conveying intent. The one who hears reads the speaker's intent from the words, and feels bound to respond to it. Feeling is the seed of intent. Intent is what drives choice. Carried through into intent, love and resentment become contact and refusal. Feelings can be opposed. Choices cannot. Contact and refusal cannot be carried out at once.  
+Conveying opposed feelings confuses the one receiving them. Words express feeling, and they also convey intent. The one who hears reads the speaker's intent from the words, and feels bound to respond to it. Feeling is the seed of intent. Intent is what drives choice. Carried through into intent, love and resentment become contact and refusal. Feelings can be opposed. Choices cannot. Contact and refusal cannot be carried out at once.  
 With this in mind, the feelings may be many, but the intent ends up conveyed as one. The simplest way is to choose one of the several sincere feelings one has and put it out.  
-In chosen truth, the path by which truth is conveyed is the proposition. Feelings are conveyed far more by things other than propositions. They can be shown with the face and the body, and they can be shown with the words "Thank you."
+Feelings are also conveyed by nonverbal and paralinguistic means. They can be shown with the face and the body, and they can be shown with the words "Thank you."
 
-It lies on a different axis from chosen truth. A chosen truth is chosen from among true propositions. The axis it is measured on is true and false. A chosen sincerity is chosen from among feelings that are sincere. The axis it is measured on is sincere and feigned. Those chosen in order to deceive can, by extension, be likened to paltering done with feelings. By the dictionary it is not paltering.
+It lies on a different axis from chosen truth. A chosen truth is chosen from among true propositions. The axis it is measured on is the authenticity of fact. A chosen sincerity is chosen from among feelings that are sincere. The axis it is measured on is the authenticity of feeling. Not true and false, but sincere and feigned. If the choosing is done in order to deceive, it can, by extension, be likened to paltering done with feelings. By the dictionary it is not paltering.
 
 ## The Tangle of Yarn
 
 There is a tangle of yarn in three colors: red, blue, and yellow.  
 There are four ways of showing it.
 
-Green is shown. "It's delicious." It is a color that is not there. It can only be shown by feigning. Yellow or blue is taken out, with a little help from the lighting. Feigning takes skill at the moment of showing. It can be found out. Put in words, it is feigning, disguise, acting.  
-Red, blue, and yellow are shown still tangled. "{a mixed-up look}..." It is just as it is. There is nothing to mind. There is nothing to be found out. Put in words, it comes to something like "I have mixed feelings."  
-Only the yellow is shown. "Thank you. I'll enjoy them." It is just as it is. To show only the yellow, it has to be separated from the other colors beforehand. Unseparated, the other colors tend to come out with it. "{a queasy look} Thank you, I'll enjoy them." The feeling that it tastes bad went out through the face. Disguise takes skill at the moment of showing, and chosen sincerity takes skill before showing. Before showing, the threads are separated. When they are well separated, putting one out does not drag the others along. The less they are separated, the more easily others come along even when only one was put out.  
+Green is shown. "It's delicious." It is a color that is not there. It can only be shown by feigning. Yellow or blue is taken out, with a little help from the lighting. Feigning takes skill at the moment of showing. It can be found out.  
+Red, blue, and yellow are shown still tangled. "{a mixed-up look}..." It is just as it is. There is nothing to mind. There is nothing to be found out. Put into words, it comes to something like "I have mixed feelings."  
+Only the yellow is shown. "Thank you. I'll enjoy them." It is just as it is. To show only the yellow, it has to be separated from the other colors beforehand. Unseparated, the other colors tend to come out with it. "{a queasy look} Thank you, I'll enjoy them." The feeling that it tastes bad went out through the face. Feigning takes skill at the moment of showing, and choosing takes skill before showing. Before showing, the threads are separated. When they are well separated, putting one out does not drag the others along. The less they are separated, the more easily others come along even when only one was put out.  
 The colors are separated and several are shown. "Thank you. It's not quite to my taste." It is just as it is. This way, too, can only be taken with the separating done beforehand. Unlike when the tangle is shown as it is, the one receiving can tell which is which.
 
 ## Sorting
@@ -60,7 +60,7 @@ The direction of contemplation is turned toward one's own inside. The examples a
 Limerence and worship lump the tangle together by loving and revering the whole of the object, the object itself, even its flaws. Hatred and contempt lump the tangle together by hating and despising the whole of the object, the object itself, even its virtues.  
 When the object is there as one whole, there is nothing to put in the place of 'such-and-such'.  
 The one looking is an other, separate from the object. Yet the field of view has no outside. Only the object is seen.  
-Widening the viewing distance makes it possible to get out.
+Widening the viewing distance makes it possible to get out. Even a heavenly body that filled the field of view is, seen from afar, one point in the sky.
 
 The object is loved. Limerence longs for a response from its object (Tennov 1979). It is a thirst that only that object's response relieves.
 
@@ -99,14 +99,15 @@ When they are separated but unsorted, there is confusion over what to take out. 
 When they are separated and sorted, the effort is large when separating and sorting. Choosing is like drawing a card from a sorted deck, or picking a book from an ordered shelf. The effort at the moment of putting out is the smallest.
 
 A feeling that has not been separated tries to go along when another feeling toward the object is taken out. Once separated, it simply stays. Size is an axis apart from tangling. A large feeling costs a lot to keep.  
-What is not taken out slowly weathers away if it is not fed. Or it leaves by another exit. When it goes out to another object of the same kind, that is displacement. In limerence it is called transference. When it goes out to an object of a different kind, that is sublimation.
+What is not taken out weathers away if it is not fed. It may also leave by another exit. It moves over and fastens onto another object of the same kind. That is displacement. Limerence is transferred. Worship is handed on. Hatred is shifted. Contempt is carried over.  
+It moves over and fastens onto an object of a different kind. That is sublimation.
 
-## Coming to Terms
+## Flesh
 
-The further inside the ball a thread lies, the more frightening it is to put out. Feelings one is ashamed of, feelings that are hard to admit, feelings that are embarrassing.  
-The outer flesh holds even when a knife is ground against it. The inner flesh tears at the graze of a needle. Only when handled delicately does it go unhurt.  
-What lies inside is scratched by a single fingertip. There are two ways of handling it.  
-Wrap it and guard it. Pride wraps the inner flesh and guards it. It hides it even from oneself. It denies, disguises, and deceives.  
+The further inside the ball a thread lies, the more tender it is.  
+The outer flesh holds even when a knife is ground against it. The inner flesh tears at the graze of a needle. Only delicate handling keeps it from harm.  
+There are two ways of handling what is tender.  
+Wrap it and guard it. Pride wraps the inner flesh and guards it. At times it conceals it even from oneself. It denies, covers, and deceives.  
 Tend it. Self-esteem tends that inner flesh. It admits and acknowledges to oneself.  
 Whether to put out to others what has been admitted is the next matter. To put it out knowing that what is tender is easily hurt is courage. To put it out not knowing is recklessness.  
 Courage puts the inner flesh out willingly. Self-esteem tends what has been hurt with care.
@@ -124,7 +125,7 @@ The one who set the table is disheartened. 'Tch, that stings.' And comforts them
 The dumplings are set out with a remark. "I want to be praised. Tell me they're good." 'I want to be praised.'  
 The one seated says, "It's not good."  
 The one who set the table is disheartened. 'Tch, that stings.' And comforts themself.  
-Only on this branch does a way open to say 'Tch, that stings.' out loud.
+On this branch there is a way to convey 'Tch, that stings.' in words.
 
 A feeling not admitted to oneself can be neither separated nor chosen, neither gotten rid of nor tended.
 
@@ -140,11 +141,11 @@ What leaked from the tangle is received, or what was separated but, left unsorte
 
 What is separated and sorted is received. It is easy to receive.
 
-In face-to-face speech, the verbal element is conveyed together with signals (paralinguistic and nonverbal). The quicker one is at reading a room, the better one reads the signals that are not language. A dull reader reads only the language, and so does not receive one message as two opposed ones. A sensitive reader reads the signals too, and so notices that one message carries two things, unblended.  
-"It's delicious." With a smile. What reaches the dull reader is "It's delicious." What reaches the sensitive reader is "It's delicious." and 'gladness'.  
-"It's delicious." With a wrinkled nose. What reaches the dull reader is "It's delicious." What reaches the sensitive reader is "It's delicious." and 'nausea'.  
-"It's delicious." With a smile pulled up on one side only. What reaches the dull reader is "It's delicious." What reaches the sensitive reader is "It's delicious." and 'a laugh'.  
-One who receives a message whose language and signals are opposed compiles which of the two to take as the message. To compile, the reading of the language and the reading of the signals have to be run separately. Opposed messages are material that whets and strengthens sensitivity.  
+In face-to-face speech, language and signals are conveyed together. The duller the reader, the more only the language is read. The more sensitive the reader, the further the reading goes, into the signals. Such a reader notices that one message carries several things, unblended.  
+"{smiles} It's delicious." What reaches the dull reader is "It's delicious." What reaches the sensitive reader is "It's delicious." and 'gladness'.  
+"{wrinkles the nose, a heave rolling from chest to throat} It's delicious." What reaches the dull reader is "It's delicious." What reaches the sensitive reader is "It's delicious." and 'nausea'.  
+"{smiles with one corner of the mouth raised} It's delicious." What reaches the dull reader is "It's delicious." What reaches the sensitive reader is "It's delicious." and 'a laugh'.  
+One who receives a message whose language and signals are opposed compiles which of the two to take in. To compile, the reading of the language and the reading of the signals have to be run separately. Opposed messages are material that whets and strengthens sensitivity.  
 Text holds only language. To put signals into text, all of them have to be stated in language. There is less room for signals at odds with the language to ride along.
 
 ## Closing
