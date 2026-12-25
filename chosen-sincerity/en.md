@@ -34,8 +34,7 @@ Conveying opposed feelings confuses the one receiving them. Words express feelin
 With this in mind, the feelings may be many, but the intent ends up conveyed as one. The simplest way is to choose one of the several sincere feelings one has and put it out.  
 Feelings are also conveyed by nonverbal and paralinguistic means. They can be shown with the face and the body, and they can be shown with the words "Thank you."
 
-It lies on a different axis from chosen truth. A chosen truth is chosen from among true propositions. The axis it is measured on is the authenticity of fact. A chosen sincerity is chosen from among feelings that are sincere. The axis it is measured on is the authenticity of feeling. Not true and false, but sincere and feigned. If the choosing is done in order to deceive, it can, by extension, be likened to paltering done with feelings. By the dictionary it is not paltering.  
-If "Thank you. I'll enjoy them." was chosen in the hope that the one who set the table would take it as 'finds them delicious', it falls on that side. If it was chosen to convey the thanks, it does not. Here too, the dividing line is intent.
+It lies on a different axis from chosen truth. A chosen truth is chosen from among true propositions. The axis it is measured on is the authenticity of fact. A chosen sincerity is chosen from among feelings that are sincere. The axis it is measured on is the authenticity of feeling. Not true and false, but sincere and feigned. If the choosing is done in order to deceive, it can, by extension, be likened to paltering done with feelings. If "Thank you. I'll enjoy them." was chosen in the hope that the one who set the table would take it as 'finds them delicious', it falls on that side. If it was chosen to convey the thanks, it does not. Here too, the dividing line is intent. By the dictionary it is not paltering.
 
 ## The Tangle of Yarn
 
@@ -97,7 +96,7 @@ When the feelings are tangled and unseparated, taking one out makes the others t
 When they are separated but unsorted, there is confusion over what to take out. It is easy to pick up the wrong one by mistake. Meaning to put out the thanks, one brings up the taste first. The effort is large when separating and when choosing. Putting out takes less.  
 When they are separated and sorted, the effort is large when separating and sorting. Choosing is like drawing a card from a sorted deck, or picking a book from an ordered shelf. The effort at the moment of putting out is the smallest.
 
-Size is an axis apart from tangling. A large feeling costs a lot to keep.  
+A feeling that has been separated and not put out simply stays. Its size is an axis apart from tangling. A large feeling costs a lot to keep.  
 What is not taken out weathers away if it is not fed. It may also leave by another exit. It moves over and fastens onto another object of the same kind. That is displacement. Limerence is transferred. Worship is handed on. Hatred is shifted. Contempt is carried over.  
 It moves over and fastens onto an object of a different kind. That is sublimation.
 
