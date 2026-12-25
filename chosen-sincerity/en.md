@@ -34,7 +34,8 @@ Conveying opposed feelings confuses the one receiving them. Words express feelin
 With this in mind, the feelings may be many, but the intent ends up conveyed as one. The simplest way is to choose one of the several sincere feelings one has and put it out.  
 Feelings are also conveyed by nonverbal and paralinguistic means. They can be shown with the face and the body, and they can be shown with the words "Thank you."
 
-It lies on a different axis from chosen truth. A chosen truth is chosen from among true propositions. The axis it is measured on is the authenticity of fact. A chosen sincerity is chosen from among feelings that are sincere. The axis it is measured on is the authenticity of feeling. Not true and false, but sincere and feigned. If the choosing is done in order to deceive, it can, by extension, be likened to paltering done with feelings. By the dictionary it is not paltering.
+It lies on a different axis from chosen truth. A chosen truth is chosen from among true propositions. The axis it is measured on is the authenticity of fact. A chosen sincerity is chosen from among feelings that are sincere. The axis it is measured on is the authenticity of feeling. Not true and false, but sincere and feigned. If the choosing is done in order to deceive, it can, by extension, be likened to paltering done with feelings. By the dictionary it is not paltering.  
+If "Thank you. I'll enjoy them." was chosen in the hope that the one who set the table would take it as 'finds them delicious', it falls on that side. If it was chosen to convey the thanks, it does not. Here too, the dividing line is intent.
 
 ## The Tangle of Yarn
 
@@ -43,7 +44,7 @@ There are four ways of showing it.
 
 Green is shown. "It's delicious." It is a color that is not there. It can only be shown by feigning. Yellow or blue is taken out, with a little help from the lighting. Feigning takes skill at the moment of showing. It can be found out.  
 Red, blue, and yellow are shown still tangled. "{a mixed-up look}..." It is just as it is. There is nothing to mind. There is nothing to be found out. Put into words, it comes to something like "I have mixed feelings."  
-Only the yellow is shown. "Thank you. I'll enjoy them." It is just as it is. To show only the yellow, it has to be separated from the other colors beforehand. Unseparated, the other colors tend to come out with it. "{a queasy look} Thank you, I'll enjoy them." The feeling that it tastes bad went out through the face. Feigning takes skill at the moment of showing, and choosing takes skill before showing. Before showing, the threads are separated. When they are well separated, putting one out does not drag the others along. The less they are separated, the more easily others come along even when only one was put out.  
+Only the yellow is shown. "Thank you. I'll enjoy them." It is just as it is. To show only the yellow, it has to be separated from the other colors beforehand. Unseparated, the other colors tend to come out with it. "{a queasy look} Thank you, I'll enjoy them." The feeling that it tastes bad went out through the face. Feigning takes skill at the moment of showing, and choosing takes skill before showing. Before showing, the threads are separated.  
 The colors are separated and several are shown. "Thank you. It's not quite to my taste." It is just as it is. This way, too, can only be taken with the separating done beforehand. Unlike when the tangle is shown as it is, the one receiving can tell which is which.
 
 ## Sorting
@@ -70,35 +71,33 @@ The distance is widened. The place where the feeling has settled is separated in
 'The object's witty way with words' is loved.  
 When it is aimed at the whole, only that object's response relieves it. The more it is separated into physical and universal attributes, the more replaceable it becomes. The more replaceable, the likelier it is to move to another object. Looks that are geometrically similar can be found or made. A warm embrace is to be had from other people too. A way with words is the kind of skill that is acquired by learning.
 
-The distance is widened further.  
-The feeling that has settled is separated not into parts of the object but into snapshots. A time axis comes in. Memory is in the past. The tense of the sentence changes.  
+The distance is widened further. A time axis is added.  
+The feeling that has settled is separated not into parts of the object but into snapshots. Memory is in the past. The tense of the sentence changes.  
 'The lovely looks the object showed in a certain scene' were loved.  
 'The tender act the object showed in a certain scene' was loved.  
 'That droll remark the object made in a certain scene' was loved.  
 When it is aimed at the object, the place where the feeling has settled is the object. Separated into snapshots, the place where the feeling has settled is memory. Memory is not in the object but in oneself. It is the object as it was at one time. With a time axis comes a future. Looks that were beautiful can turn ugly. A tender embrace can freeze over. Drollery can dry up.  
-What the object was then may not be in the object now. Even if the object now responds, it is not what it was then that has responded. So the response is unnecessary.
+Even if the object now responds, it is not what it was then that has responded. A memory cannot respond. So the response is impossible. There is nowhere outside for the longing to go.
 
 The object is hated. Hatred longs for the ruin of its object. It is a thirst that only that object's ruin relieves.
 
-The distance is widened. The place where the feeling has settled is separated into parts of the object. 'The object's slick looks' are hated. 'The object's indiscriminate embrace' is hated. 'The object's cunning way with words' is hated. When it is aimed at the whole, only that object's ruin relieves it. Once separated, what is to be ruined grows blurry. Looks that are geometrically similar can be met with or can come about. An indiscriminate embrace is to be had from other people too. A cunning way with words is a skill acquired by learning. Even if the object is destroyed, what is hated remains.
+The distance is widened. The place where the feeling has settled is separated into parts of the object. 'The object's pretty looks' are hated. 'The object's indiscriminate embrace' is hated. 'The object's cunning way with words' is hated. When it is aimed at the whole, only that object's ruin relieves it. Once separated, what is to be ruined grows blurry. Looks that are geometrically similar can be met with or can come about. An indiscriminate embrace is to be had from other people too. A cunning way with words is a skill acquired by learning. Even if the object is destroyed, what is hated remains.
 
-The distance is widened further. The feeling that has settled is separated not into parts of the object but into snapshots. A time axis comes in. Memory is in the past. The tense of the sentence changes. 'The slick looks the object showed in a certain scene' were hated. 'That indiscriminate carrying-on the object showed in a certain scene' was hated. 'That cunning remark the object made in a certain scene' was hated. When it is aimed at the object, the place where the feeling has settled is the object. Separated into snapshots, the place where the feeling has settled is memory. Memory is not in the object but in oneself. It is the object as it was at one time. With a time axis comes a future. Looks that were slick can fade. An indiscriminate embrace can close. Skill can dull. What the feeling has settled on is inside oneself. A memory cannot be destroyed. So the ruin is impossible. There is nowhere outside for the longing to go.
+The distance is widened further. A time axis is added.  
+The feeling that has settled is separated not into parts of the object but into snapshots. Memory is in the past. The tense of the sentence changes. 'The pretty looks the object showed in a certain scene' were hated. 'That indiscriminate carrying-on the object showed in a certain scene' was hated. 'That cunning remark the object made in a certain scene' was hated. When it is aimed at the object, the place where the feeling has settled is the object. Separated into snapshots, the place where the feeling has settled is memory. Memory is not in the object but in oneself. It is the object as it was at one time. With a time axis comes a future. Looks that were pretty can fade. An indiscriminate embrace can close. Skill can dull. What the feeling has settled on is inside oneself. Even if the object now is destroyed, it is not what it was then that is destroyed. A memory cannot be destroyed. So the ruin is impossible. There is nowhere outside for the longing to go.
 
-Separating and sorting take effort. The effort is inversely proportional to the distance between the two. When the two draw close, what was separated and sorted can tangle again.
+What is inside can be handled by oneself. Separating and sorting take effort. The effort is inversely proportional to the distance between the two. When the two draw close, what was separated and sorted can tangle again.
 
 ## Effort
 
-The effort of putting out comes from the tangle. When the separating is well done, putting out just one in expression meets no pressure from the others to come out.  
+The effort of putting out comes from the tangle.  
 When the feeling has settled on the whole, it is hard to put out just one.
 
-When threads of different colors are left unseparated, one is taken out and another comes along. "Thank you, I'll enjoy them," said with a sneer. The laugh at the trick has leaked.  
-When they are separated but left unsorted, it is easy to pick up the wrong one by mistake. Meaning to put out the thanks, one brings up the taste first.
-
-When they are tangled and unseparated, taking one out makes the others try to come along. Holding them back is suppression. The effort is large at the moment of putting out.  
-When they are separated but unsorted, there is confusion over what to take out. The effort is large when separating and when choosing. Putting out takes less.  
+When the feelings are tangled and unseparated, taking one out makes the others try to come along. "Thank you, I'll enjoy them," said with a sneer. The laugh at the trick has leaked. Holding them back is suppression. The effort is large at the moment of putting out.  
+When they are separated but unsorted, there is confusion over what to take out. It is easy to pick up the wrong one by mistake. Meaning to put out the thanks, one brings up the taste first. The effort is large when separating and when choosing. Putting out takes less.  
 When they are separated and sorted, the effort is large when separating and sorting. Choosing is like drawing a card from a sorted deck, or picking a book from an ordered shelf. The effort at the moment of putting out is the smallest.
 
-A feeling that has not been separated tries to go along when another feeling toward the object is taken out. Once separated, it simply stays. Size is an axis apart from tangling. A large feeling costs a lot to keep.  
+Size is an axis apart from tangling. A large feeling costs a lot to keep.  
 What is not taken out weathers away if it is not fed. It may also leave by another exit. It moves over and fastens onto another object of the same kind. That is displacement. Limerence is transferred. Worship is handed on. Hatred is shifted. Contempt is carried over.  
 It moves over and fastens onto an object of a different kind. That is sublimation.
 
@@ -139,7 +138,7 @@ What is tangled and unseparated is received. Taken in as it is, it tangles symme
 
 What leaked from the tangle is received, or what was separated but, left unsorted, came out wrong. What was put out is not even. It is confusing.
 
-What is separated and sorted is received. It is easy to receive.
+What is separated and sorted is received. It is easy to receive. When only one is received, it is easily taken for the whole.
 
 In face-to-face speech, language and signals are conveyed together. The duller the reader, the more only the language is read. The more sensitive the reader, the further the reading goes, into the signals. Such a reader notices that one message carries several things, unblended.  
 "{smiles} It's delicious." What reaches the dull reader is "It's delicious." What reaches the sensitive reader is "It's delicious." and 'gladness'.  
