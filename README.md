@@ -4,7 +4,7 @@
 
 Personal essays, published via GitHub Pages: https://nonasking.github.io/essays/
 
-- **A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Sincerity** (Korean only). [Korean](https://nonasking.github.io/essays/chosen-sincerity/)
+- **A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Sincerity**. [Korean](https://nonasking.github.io/essays/chosen-sincerity/) / [English](https://nonasking.github.io/essays/chosen-sincerity/en/)
 - **Extrapolation** (Korean only). [Korean](https://nonasking.github.io/essays/extrapolation/)
 - **A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Truth**. [Korean](https://nonasking.github.io/essays/chosen-truth/) / [English](https://nonasking.github.io/essays/chosen-truth/en/)
 - **Tangerine** [Korean](https://nonasking.github.io/essays/tangerine/) / [English](https://nonasking.github.io/essays/tangerine/en/)

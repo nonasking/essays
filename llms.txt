@@ -53,7 +53,7 @@
 - [귤](https://nonasking.github.io/essays/tangerine/): 2026-12. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/tangerine/index.md)
 - [LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 고른 진실](https://nonasking.github.io/essays/chosen-truth/): 2026-12. 참인 것들 가운데 자리에 맞게 골라서 말한 것이 고른 진실이다. 그 가운데 속일 의도로 고른 것, 팰터링에 대하여. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/chosen-truth/index.md)
 - [외삽](https://nonasking.github.io/essays/extrapolation/): 2026-12. 외삽은 보이지 않는 것을 그린다. 한국어로만 있다. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/extrapolation/index.md)
-- [LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 고른 진심](https://nonasking.github.io/essays/chosen-sincerity/): 2026-12. 진심인 마음 가운데 골라서 내놓은 것이 고른 진심이다. 고르려면 먼저 분리하고 정리해 둔다. 한국어로만 있다. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/chosen-sincerity/index.md)
+- [LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 고른 진심](https://nonasking.github.io/essays/chosen-sincerity/): 2026-12. 진심인 마음 가운데 골라서 내놓은 것이 고른 진심이다. 고르려면 먼저 분리하고 정리해 둔다. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/chosen-sincerity/index.md)
 
 ## Essays (English, by publication date)
 
@@ -79,6 +79,7 @@
 - [아이](https://nonasking.github.io/essays/%EC%95%84%EC%9D%B4/en/): 2026-12. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/%EC%95%84%EC%9D%B4/en.md)
 - [Tangerine](https://nonasking.github.io/essays/tangerine/en/): 2026-12. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/tangerine/en.md)
 - [A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Truth](https://nonasking.github.io/essays/chosen-truth/en/): 2026-12. What is said by choosing, from among things that are true, what fits the occasion. On paltering, the truths chosen with the intent to deceive. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/chosen-truth/en.md)
+- [A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Sincerity](https://nonasking.github.io/essays/chosen-sincerity/en/): 2026-12. What is put out by choosing from among feelings that are sincere. To choose, the feelings are first separated and sorted. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/chosen-sincerity/en.md)
 
 ## Optional
 

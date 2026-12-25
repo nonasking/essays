@@ -46,7 +46,7 @@ description: 쓸 수밖에 없는 것들 · Tasting Notes
 
 <div class="list-en" lang="en" markdown="1">
 
-- **[A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Sincerity](./chosen-sincerity/)** (Korean only) <small>2026-12</small>
+- **[A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Sincerity](./chosen-sincerity/en/)** <small>2026-12</small>
 - **[Extrapolation](./extrapolation/)** (Korean only) <small>2026-12</small>
 - **[A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Truth](./chosen-truth/en/)** <small>2026-12</small>
 - **[Tangerine](./tangerine/en/)** <small>2026-12</small>
