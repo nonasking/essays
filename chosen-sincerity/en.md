@@ -136,7 +136,7 @@ An opposed message is confusing. Opposed feelings are bewildering. A response to
 
 ## Closing
 
-The more even feelings have been made, the easier they are to choose.
+The more even feelings have been made, the easier they are to choose. To respond to what is tangled, someone has to untangle it. Who puts in that effort, and when, is a choice. The first choice is the share of the one who conveys the feelings.
 
 <small>*In Korean, the word for "chosen" (고른) also means "even."*</small>
 
