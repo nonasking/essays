@@ -83,7 +83,7 @@ The feeling that has settled is separated not into parts of the object but into 
 When the distance is widened as far as the time axis, what the feeling has settled on is not the whole but a snapshot. A dissected snapshot is a single color. The sense of contradiction dissolves. Each color's shots are stored in the compartment that fits that color. They take up less room in the heart. The heaviness lightens.  
 Separating and sorting take effort. The effort is inversely proportional to the distance between the two. When the two draw close, what was separated and sorted can tangle again.
 
-## Clumsy Solutions and Other Solutions
+## Clumsy Solutions
 
 Choosing a sincere feeling and putting it out is hard. Often something else leaks.
 
@@ -91,6 +91,8 @@ Choosing a sincere feeling and putting it out is hard. Often something else leak
 Meaning to put out the thanks, one brings up the taste first. It was separated but not sorted, and the wrong one came out.  
 The less separated and sorted the feelings are, the larger the effort of choosing and putting out. The others have to be held back so that they do not come out.  
 When they are separated and sorted, the effort was already paid then. The effort of choosing and putting out is small. It is like drawing a card from a sorted deck, or picking a book from an ordered shelf.
+
+## Other Solutions
 
 A feeling that has been separated and not put out simply stays. Its size is an axis apart from tangling. A large feeling costs a lot to keep.  
 What is not taken out weathers away if it is not fed. It may also leave by another exit. It moves over and fastens onto another object of the same kind. That is displacement. Limerence is transferred. Worship is handed on. Hatred is shifted. Contempt is carried over.  
