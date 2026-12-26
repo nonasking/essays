@@ -107,7 +107,7 @@ Courage puts the inner flesh out willingly. Self-esteem tends what has been hurt
 
 The one who set the table wants to be praised.
 
-The dumplings are set out with a remark. "It's not great, is it." '-'  
+The dumplings are set out with a remark. "It's not great, is it." &lsquo;-&rsquo;  
 The one seated says, "It's not good."  
 The one who set the table feels uneasy. Why, nobody knows.
 
