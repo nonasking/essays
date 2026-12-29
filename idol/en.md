@@ -13,7 +13,7 @@ description: "How an idol is born, and replaced."
 
 ## Sang (像): Image
 
-Everything alive vibrates. To withstand, one looks for something that does not move. Longing gathers and hangs an object up. An idol is born.  
+Everything alive vibrates. To withstand, one looks for something that does not move. Longing that has gathered hangs an object up. An idol is born.  
 Extrapolation (外揷) fills in the part that is not seen and draws it. An object of one color takes up, in the mind, the room of that color. An object of many colors takes up as much room as its colors. Extrapolation about an object of one color, which never fails to fit, is economical. It is stable. It is eternal. To draw an object of many colors in one color, it has to be lumped together. The farther off it is hung, the easier it is to lump together. Even an object of many colors looks like one color from far away.  
 The object's trajectory gets in the way of an extrapolation that does not change. To fix a living thing in place, it is killed and hung up. This is taxidermy.
 
@@ -59,7 +59,7 @@ What was taken as one color flips to the opposite color. It is a color inversion
 
 The picture is symmetrical. Gravity runs one way. The axis sets the direction. Above and below divide across the axis. Above and below decide the direction of gravity. In good and evil, good is above; in beauty and ugliness, beauty; in superior and inferior, the superior. The weight that hangs and the weight that steps both bear downward.  
 When the axis moves, the idol flips. It is a change of regime (換局). When ethics change, what was high yesterday is low today.  
-When the axis stays, the idol flips with counterexamples as the material. It is a seesaw. It is measured again. Superior and inferior is measured by the finest deed. Good and evil is measured by the worst deed (Skowronski & Carlston 1987). Beauty and ugliness is measured by the beauty of the moment it is looked at.
+When the axis stays, the idol flips with counterexamples as the material. It is a seesaw. It is measured again.
 
 What is high flips to what is low. Pulling down what is high takes load. Gravity helps. When many hook their hands on and hang, it comes down by many small shares. Looking up is also hanging on. The greater part of the weight that pulls it down belongs to those who had leaned on it. Pulling down what is above is light and pleasant. The sense that something is overhead gives stability and trust and, at the same time, the urge to win (好勝心) and the unease of being looked down on. Pulling it down relieves the urge to win and the unease. What falls first reaches the height of the one who looks. Once its position is comparable, envy arises. That is one of the things that send the object farther down. What falls goes down to the feet. If those who had hung from it still need somewhere to ground, they step on the fallen thing as it is. What was high heads, in that way, for the end of the shaft.
 
@@ -73,13 +73,12 @@ There is a way to bring it back to the same position while sparing the fatigue o
 ## Sang (常): The Constant
 
 An idol lightens the vibration of the one who is tied. When it is gone, the place it had filled is empty again. The hollow pulls. Those who have lost it, one or many, take back the vibration they had withstood through the idol.  
-They withstand by the force that is left. Or, to withstand, they look for something to take its place. The longing is displaced (轉置) onto another object. Another idol is born.
+They withstand by the force that is left. Or, to withstand, they look for something to take its place. Longing that has gathered hangs another object up. Another idol is born.
 
 ## References
 
 - National Institute of Korean Language. *Standard Korean Language Dictionary*. Entries for 지지르다 (to press down), 추어올리다 (to hoist), and 피뢰침 (lightning rod).
 - Swift, J. (1726). *Gulliver's Travels*. Part I, chs. 1, 2, 5, 7; Part II, ch. 2.
-- Skowronski, J. J., & Carlston, D. E. (1987). Social judgment and social memory: The role of cue diagnosticity in negativity, positivity, and extremity biases. *Journal of Personality and Social Psychology*, 52(4), 689-699. doi:10.1037/0022-3514.52.4.689
 - *Archives parlementaires*, 1re série, t. 97, pp. 112-113, 325-326. Decree of 26 Fructidor, Year II (12 September 1794); record of the session of the fifth sans-culottide (21 September 1794).
 - *Réimpression de l'ancien Moniteur*, t. 22, p. 30. Issue of 4 Vendémiaire, Year III (25 September 1794).
 - Fassy, P. (1867). *Marat, sa mort, ses véritables funérailles, d'après les documents empruntés aux Archives de la Préfecture de police*. Librairie du Petit Journal. Reproduces the record of the removal on 8 Ventôse, Year III (26 February 1795).
