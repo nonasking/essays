@@ -81,6 +81,7 @@ description: 우상은 어떻게 태어나고 갈리는가
 - Swift, J. (1726). *Gulliver's Travels*. 1부 1장, 2장, 5장, 7장, 2부 2장.
 - Skowronski, J. J., & Carlston, D. E. (1987). Social judgment and social memory: The role of cue diagnosticity in negativity, positivity, and extremity biases. *Journal of Personality and Social Psychology*, 52(4), 689-699. doi:10.1037/0022-3514.52.4.689
 - *Archives parlementaires*, 1re série, t. 97, pp. 112-113, 325-326. 공화력 2년 프뤽티도르 26일(1794년 9월 12일) 법령, 제5 상퀼로티드(1794년 9월 21일) 회의 기록.
+- *Réimpression de l'ancien Moniteur*, t. 22, p. 30. 공화력 3년 방데미에르 4일(1794년 9월 25일) 치.
 - Fassy, P. (1867). *Marat, sa mort, ses véritables funérailles, d'après les documents empruntés aux Archives de la Préfecture de police*. Librairie du Petit Journal. 공화력 3년 방토즈 8일(1795년 2월 26일) 반출 조서 전재.
 
 <small>*이 글은 AI와 대화한 기록들을 재료로, 나와 AI가 변증법적으로 교전해서, AI의 손을 빌려서 타이핑했다.*</small>
