@@ -47,7 +47,7 @@ description: 쓸 수밖에 없는 것들 · Tasting Notes
 
 <div class="list-en" lang="en" markdown="1">
 
-- **[The Idol](./idol/)** (Korean only) <small>2026-12</small>
+- **[The Idol](./idol/en/)** <small>2026-12</small>
 - **[A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Sincerity](./chosen-sincerity/en/)** <small>2026-12</small>
 - **[Extrapolation](./extrapolation/en/)** <small>2026-12</small>
 - **[A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Truth](./chosen-truth/en/)** <small>2026-12</small>
