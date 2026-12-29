@@ -7,7 +7,7 @@ description: 외삽은 보이지 않는 것을 그린다.
 
 # 외삽
 
-<small>[nonasking](https://github.com/nonasking) · 2026-12</small>
+<small>[nonasking](https://github.com/nonasking) · 2026-12 · [English version](./en/)</small>
 
 <small>*작성 과정에 AI를 깊이 활용한 글입니다. 정확히 어떻게였는지는 글 끝에 밝혀 두었습니다.*</small>
 
