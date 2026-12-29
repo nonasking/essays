@@ -4,6 +4,7 @@
 
 Personal essays, published via GitHub Pages: https://nonasking.github.io/essays/
 
+- **The Idol** (Korean only). [Korean](https://nonasking.github.io/essays/idol/)
 - **A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Sincerity**. [Korean](https://nonasking.github.io/essays/chosen-sincerity/) / [English](https://nonasking.github.io/essays/chosen-sincerity/en/)
 - **Extrapolation**. [Korean](https://nonasking.github.io/essays/extrapolation/) / [English](https://nonasking.github.io/essays/extrapolation/en/)
 - **A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Truth**. [Korean](https://nonasking.github.io/essays/chosen-truth/) / [English](https://nonasking.github.io/essays/chosen-truth/en/)

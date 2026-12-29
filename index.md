@@ -15,6 +15,7 @@ description: 쓸 수밖에 없는 것들 · Tasting Notes
 
 <div class="list-ko" lang="ko" markdown="1">
 
+- **[우상](./idol/)** <small>2026-12</small>
 - **[LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 고른 진심](./chosen-sincerity/)** <small>2026-12</small>
 - **[외삽](./extrapolation/)** <small>2026-12</small>
 - **[LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 고른 진실](./chosen-truth/)** <small>2026-12</small>
@@ -46,6 +47,7 @@ description: 쓸 수밖에 없는 것들 · Tasting Notes
 
 <div class="list-en" lang="en" markdown="1">
 
+- **[The Idol](./idol/)** (Korean only) <small>2026-12</small>
 - **[A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Sincerity](./chosen-sincerity/en/)** <small>2026-12</small>
 - **[Extrapolation](./extrapolation/en/)** <small>2026-12</small>
 - **[A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Truth](./chosen-truth/en/)** <small>2026-12</small>
