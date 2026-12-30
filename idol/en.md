@@ -36,7 +36,7 @@ In Lilliput Gulliver was called the Man-Mountain. In Brobdingnag he was put in a
 What is high and heavy is enshrined. An ancestral tablet, a bronze statue.  
 What is high and light is hoisted. A ride on the shoulders, a slogan, a flag.  
 What is low and heavy is pressed down or stepped on. A pressing stone, a banned book, a stepping stone.  
-What is low and light is trampled. A punching bag, a slur.  
+What is low and light is trampled. A punching bag, a whipping boy, a slur.  
 But the weight of an idol is a drawn weight. It can differ from the real weight of the object that was hung.  
 The mechanics differ according to whether the real weight is lighter, the same, or heavier.  
 If lighter, the idol is swung about. Those who were tied to the idol come loose. If they were many, they scatter.  
