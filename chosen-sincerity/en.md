@@ -132,7 +132,7 @@ What is tangled and unseparated is received. Taken in as it is, it tangles symme
 What is feigned is received. If it is not found out, a color that is not there is received as one that is. If it is found out, the fact of the feigning is received along with it.
 
 What is separated and sorted is received. It is easy to receive. When only one is received, it is easily taken for the whole.  
-What leaked from the tangle is received, or what was separated but, left unsorted, came out wrong. What was put out is not even. It is confusing.
+What leaked from the tangle is received, or what was separated but, left unsorted, came out wrong. What is received is not even. It is bewildering.
 
 An opposed message is confusing. Opposed feelings are bewildering. A response to love and resentment does not narrow down to one of contact and refusal. To respond with an intent or a choice, the receiver has to choose one color from among the feelings conveyed.
 
