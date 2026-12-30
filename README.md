@@ -4,6 +4,7 @@
 
 Personal essays, published via GitHub Pages: https://nonasking.github.io/essays/
 
+- **Hades' Table**. [Korean](https://nonasking.github.io/essays/hades-table/) / [English](https://nonasking.github.io/essays/hades-table/en/)
 - **The Idol**. [Korean](https://nonasking.github.io/essays/idol/) / [English](https://nonasking.github.io/essays/idol/en/)
 - **A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Sincerity**. [Korean](https://nonasking.github.io/essays/chosen-sincerity/) / [English](https://nonasking.github.io/essays/chosen-sincerity/en/)
 - **Extrapolation**. [Korean](https://nonasking.github.io/essays/extrapolation/) / [English](https://nonasking.github.io/essays/extrapolation/en/)
