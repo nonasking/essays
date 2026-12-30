@@ -55,7 +55,7 @@
 - [외삽](https://nonasking.github.io/essays/extrapolation/): 2026-12. 외삽은 보이지 않는 것을 그린다. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/extrapolation/index.md)
 - [LLM이 아닌 인간과 대화하는 히치하이커를 위한 안내서: 고른 진심](https://nonasking.github.io/essays/chosen-sincerity/): 2026-12. 진심인 마음 가운데 골라서 내놓은 것이 고른 진심이다. 고르려면 먼저 분리하고 정리해 둔다. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/chosen-sincerity/index.md)
 - [우상](https://nonasking.github.io/essays/idol/): 2026-12. 우상은 어떻게 태어나고 갈리는가. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/idol/index.md)
-- [하데스의 식탁](https://nonasking.github.io/essays/hades-table/): 2026-12. 묻지 않고 내민 손은 언제 따뜻함이고 언제 폭력인가. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/hades-table/index.md)
+- [하데스의 식탁](https://nonasking.github.io/essays/hades-table/): 2026-12. 묻지 않고 내민 손의 빛과 그늘에 관하여. [마크다운 원문](https://raw.githubusercontent.com/nonasking/essays/main/hades-table/index.md)
 
 ## Essays (English, by publication date)
 
@@ -84,7 +84,7 @@
 - [Extrapolation](https://nonasking.github.io/essays/extrapolation/en/): 2026-12. Extrapolation draws what is not seen. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/extrapolation/en.md)
 - [A Hitchhiker's Guide to Talking with Humans, Not LLMs: Chosen Sincerity](https://nonasking.github.io/essays/chosen-sincerity/en/): 2026-12. What is put out by choosing from among feelings that are sincere. To choose, the feelings are first separated and sorted. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/chosen-sincerity/en.md)
 - [The Idol](https://nonasking.github.io/essays/idol/en/): 2026-12. How an idol is born, and replaced. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/idol/en.md)
-- [Hades' Table](https://nonasking.github.io/essays/hades-table/en/): 2026-12. When a hand held out without asking is warmth, and when it is violence. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/hades-table/en.md)
+- [Hades' Table](https://nonasking.github.io/essays/hades-table/en/): 2026-12. On the light and shade of a hand held out without asking. [Markdown source](https://raw.githubusercontent.com/nonasking/essays/main/hades-table/en.md)
 
 ## Optional
 

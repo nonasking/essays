@@ -2,7 +2,7 @@
 title: "Hades' Table"
 permalink: /hades-table/en/
 lang: en
-description: "When a hand held out without asking is warmth, and when it is violence."
+description: "On the light and shade of a hand held out without asking."
 ---
 
 # Hades' Table

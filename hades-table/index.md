@@ -2,7 +2,7 @@
 title: 하데스의 식탁
 permalink: /hades-table/
 lang: ko
-description: 묻지 않고 내민 손은 언제 따뜻함이고 언제 폭력인가
+description: 묻지 않고 내민 손의 빛과 그늘에 관하여
 ---
 
 # 하데스의 식탁
