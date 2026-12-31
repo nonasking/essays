@@ -11,7 +11,7 @@ description: "On the light and shade of a hand held out without asking."
 
 <small>*This essay was written with heavy use of AI. Exactly how is disclosed at the end.*</small>
 
-A table has been set before you. What sits on it smells sweet.  
+A table has been set before you. A sweet smell rises from it.  
 Is that table Hades' table? Is that sweetness Hades' pomegranate?
 
 ## The Pomegranate
@@ -50,7 +50,7 @@ Seen from the receiving side, Hades' hand and the Samaritan's hand have the same
 **The Price**
 
 Sweet things are seldom free. Paternalism presupposes a slope. The one who holds out stands higher. The one who stands higher sets the price. The moment a price attaches to what is given, giving becomes an exchange. It has a debit and a credit, so it is a reckoning. It can be measured.
-The pomegranate was sweet. The price was paid in her seasons. Measured, what was given and what was taken differ in currency and in unit. Lending an arm does not entitle one to be repaid in a leg. The going rate of a pomegranate cannot be known. But she was the daughter of the goddess who brings forth grain and fruit. Not a house where fruit is scarce.
+The pomegranate was sweet. The price was paid in her seasons. Measured, what was given and what was taken differ in currency and in unit. Lending an arm does not entitle one to be repaid in a leg. The sources give no going rate for a pomegranate. But she was the daughter of the goddess who brings forth grain and fruit. Not a house where fruit is scarce.
 
 The Samaritan set no price. He paid the innkeeper two denarii himself (Luke 10:35).
 
