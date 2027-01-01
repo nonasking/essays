@@ -29,8 +29,8 @@ It interferes with the other's liberty or autonomy. It is done without the other
 
 ## Light
 
-On the far side from paternalism stands individualism. The light of paternalism shows in the shadow of the opposite extreme.
-A world of extreme individualism. In this world overreach is the chief of vices.
+On the far side from paternalism stands non-interference. The light of paternalism shows in the shadow of the opposite extreme.
+A world of extreme non-interference. In this world overreach is the chief of vices.
 The man who fell among robbers and was left half dead says not a word in the text. Nor does the Samaritan ask. He bound up the wounds, set the man on his own animal, and brought him to an inn (Luke 10:30-35). In this world the Samaritan is barred by the commandment against overreach. Those who cannot make their will known are not rescued, and die.
 
 The cells of a honeycomb, perfectly symmetric. A cold, indifferent, geometrically stable form. Friction comes from asymmetry in what passes back and forth. Warmth is a by-product of friction.
