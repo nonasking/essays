@@ -86,7 +86,7 @@ Is this table Hades' table? Is this sweetness Hades' pomegranate?
 From the receiving seat it is hard to tell. It divides when it is pushed away and when it is eaten.  
 Pushed away, does it withdraw? Eaten, what must be paid?  
 What keeps you from pushing it away, what carries an unspoken price once eaten, what does its damage once eaten and leaves no one to claim from: whatever it tastes like, it is on Hades' table.  
-Whoever eats the food of the underworld is bound to the underworld. What is swallowed cannot be spat out.
+Whoever eats the food of the underworld is bound to the underworld. A table set before you is hard to send back. What is swallowed is harder to spit out.
 
 ## References
 
